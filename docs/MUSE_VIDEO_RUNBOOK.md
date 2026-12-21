@@ -57,6 +57,16 @@ ask Muse Code to check that ID and download the output. The browser
 playground history we saw listed only videos made in that browser.
 An empty history there says nothing about a command-line submission.
 
+**Recover a missing ID before spending more allowance.** We recovered
+the timed-out job from the same account using Meta's read-only
+[List videos](https://dev.meta.ai/docs/api-reference/videos/list-videos)
+operation. Where an authorized client has access to the same project,
+list recent jobs, then match submission time, duration, size and prompt.
+Check the status and use [Download video content](https://dev.meta.ai/docs/api-reference/videos/download-video-content)
+for the completed match. Check the first shot and dialogue locally. A
+different project's empty list is inconclusive. The recovered 18-second
+file had all 432 frames and native sound. No second render was needed.
+
 See Meta's [video generation guide](https://dev.meta.ai/docs/muse-code/video-generation),
 [sign-in guide](https://dev.meta.ai/docs/muse-code/auth) and
 [subscription allowances](https://dev.meta.ai/docs/muse-code/subscriptions).
@@ -813,8 +823,29 @@ was nearly square at frame 31 and the right side was clear by frame
 48. Projecting the original room onto separate planes for the wall
 and foreground preserved the lighting. The connecting lead initially
 passed in front of the foreground edge. Give that surface priority
-when hiding the end of the lead. These observations concern the 3D
-edit. We could not evaluate the generated camera move from a timeout.
+when hiding the end of the lead. These observations concern the 3D edit.
+
+**Measure how closely Muse followed the guide.** The recovered take
+used a separate five-second camera guide at 24 fps. We tracked the
+center of a dark circle in the 1280 × 720 guide and result. Frame
+numbers start at zero.
+
+| Frame | Guide center in pixels | Muse center in pixels |
+| --- | --- | --- |
+| 0 | (1022, 339) | Outside the frame |
+| 12 | (879, 338) | (1080, 342) |
+| 36 | (589, 338) | (595, 338) |
+| 60 | (571, 341) | (571, 341) |
+| 84 | (588, 352) | (589, 351) |
+| 119 | (649, 368) | (649, 368) |
+
+The prompt asked for the detail to enter from the right, although the
+guide already showed it at the start. Muse gave us that entrance, then
+followed the guide closely. Both ends of the housing appeared in the
+intended order. The generated wall also resembled the guide. Put the
+intended surfaces, shadows and exact starting frame in a motion guide.
+If a new design arrives after rendering, preserve the approved movement
+and replace the geometry in each view, including the final frame.
 
 **Start tracking glass before it shows a picture.** A viewer caught
 flicker at the bottom of a pan. A bright reflection hid part of the
@@ -866,15 +897,34 @@ and reply as timing references. A speaking video can show gaze and
 mouth movement. Mute it if its sound would compete with the voice
 reference. Audition each file alone and verify the order in the call.
 
-An example instruction for this test is “She speaks in the low, close
+The key directions in this test were “She speaks in the low, close
 voice of @Audio1. Use @Audio2 for the timing of her reply. He glances
 back at the page and hesitates briefly before the last part of his
 question. Use the spacing and pitch changes of @Audio3 for rhythm
 only. Give each actor their own voice. Speak only the quoted lines.”
 Compare the new answer to the saved sentence at equal volume. Listen
 for a natural change of emphasis across the turn and for a change of
-speaker at any splice. This reference combination was submitted with
-the camera test. Its effect on generation remains unverified.
+speaker at any splice.
+
+**Test the whole exchange against the image cut.** The recovered
+18-second take used four stills, the five-second motion guide, a muted
+5.42-second speaking example and three separate audio clips of 4.10,
+6.42 and 7.89 seconds. We asked for a five-second opening and six
+lines in the remaining time. All six came back with the intended
+speakers and words. We heard a softer reply and a hesitation in the
+second question. The pause fell after the opening two words, earlier
+than requested. This take changed several inputs at once, so it
+cannot isolate which reference influenced the performances.
+
+The picture cut at frame 120, exactly five seconds in. The first
+consonant arrived around 4.45 seconds. Listen across the boundary
+before trimming audio, or the first word can disappear. The first
+question also had a half-second gap before a rushed ending. We edited
+the opening word and the rest of the question separately, shortened
+the gap and slowed the rest to about 89% of recorded speed. We kept
+the original favorite sentence at its existing position. Compare the
+full exchange with and without the score, including the final short
+reply, then check lips and captions against the final mix.
 
 These changes were made in post with existing footage. The following
 are separate prompt tests for future generations. Try one change at a
