@@ -158,6 +158,43 @@ Choose a different structure when the performance depends on a single
 person's hesitation. The continuous take leaves more room for a breath.
 The intercut approach makes parallel actions easier to compare.
 
+### Make the match clear in the edit
+
+The reviewer found the previous opening too talkative and the ending
+overly sentimental. The revised brief asked for a fast visual demonstration
+with a short exchange. These steps describe the edit of one 24 fps take.
+They do not require another generation.
+
+1. **Pair similar movements.** The source followed one group through its
+   complete entrance before introducing the other. Cut from the first
+   group's footsteps to the second group's footsteps, then pair the two
+   wider shots. Keep each sound with the action that made it. Use short
+   fades at audio edits to prevent clicks.
+2. **Match the point of contact.** For two views of a flat surface, mark
+   its four corners in the same physical order. Map both sets to the same
+   destination quadrilateral with a perspective transform. Check the corners
+   over the entire shot. A fixed transform worked on these nearly stationary
+   surfaces. Track the corners when the camera moves. Watch for stretched
+   fingertips and missing pixels at the frame edges.
+3. **Check lettering at delivery size.** A label that looked credible in a
+   contact sheet had a malformed letter at full size. Retype essential
+   words, match the softness of the footage and mask any hand that passes in
+   front. Inspect the approach, contact and release frame by frame.
+4. **Separate generated behavior from compositing.** One view stopped at
+   an intermediate state. For the final 11 frames of that insert, we placed
+   moving footage from the following shot onto the surface. Match the
+   perspective, reflections and focus. Describe reconstructed behavior as
+   a simulation. Use a real recording when the video must verify behavior.
+5. **Inspect reverse angles.** Eyeglasses appeared on a foreground figure
+   only when viewed from behind. A small tracked mask against an out-of-focus
+   background removed them. Play through the full shot to check for a
+   moving seam. With a busy background, try a tighter crop or cut away.
+
+Review the new timeline after any trim. Removing ten frames at 24 fps
+moved later speech and its captions about 0.42 seconds earlier. Keep a
+copy of the source timings so that editing decisions are distinguishable
+from the model's timing.
+
 ## Review before editing
 
 Watch the full take muted, then listen with picture. Check the beginning,
