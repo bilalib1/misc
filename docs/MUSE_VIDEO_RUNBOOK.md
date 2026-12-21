@@ -81,10 +81,18 @@ Check the actual settings again before using **Send**.
 | What you see | What to do |
 | --- | --- |
 | Input video too short | Check the **reference** duration separately from the requested output. Muse rejected a 3.2-second reference and specified a four-second minimum. A 4.25-second version of the same movement passed for a ten-second output. |
-| Subscription rate limit | Check both the current window and the weekly allowance with `muse usage`. Write down the reset time. Keep the prompt fixed for the next available window. |
+| Subscription rate limit | Check the current window and the weekly allowance with `muse usage`. If the service reports exhausted quota, record the reset time in that response. A percentage left on the meter does not guarantee another job will fit. |
 | Playground says **Queued** | Follow that shot until it succeeds or fails. One request moved from Queued to a billing error in seconds. A queue entry alone does not confirm generation. |
 | **Try again** appears | Read the error on the shot and check History. If the outcome is unclear, check for an existing job or output before resubmitting. |
 | Billing verification fails | Check the account banner as well as the saved method and spend limit. In a test, the method saved successfully while a temporary hold still failed. Changing the prompt cannot resolve that failure. |
+
+**Check whether generation even started.** In one test the dashboard
+still showed a small weekly balance and ample room in the shorter
+window. Muse Code returned a 429 with the weekly reset time before
+it called the video tool. A retry got the same result. Save the inputs
+for that reset. Record this as a rejected request and exclude it from
+prompt comparisons. If a creation attempt timed out instead, follow
+the missing job procedure above before considering a retry.
 
 Treat a switch to pay-as-you-go as a separate spending decision. Check the
 [current video rates](https://dev.meta.ai/docs/pricing-rate-limits#muse-video-pricing),
@@ -783,6 +791,22 @@ miss its target. Check the press and the drag separately.
    We held the page still on release. Check the cuff, fingertip and
    bezel at full size, then play the gesture at normal speed on mute.
 
+**Watch for a second press after release.** In the next review the pad
+still appeared to hover. In one source sequence the tip moved from
+about 678 to 582 and back to 705 on a 900-unit screen. The return
+toward the control read as a bounce. The editor moved the tip onto
+the control for four frames, used one withdrawal and kept the same
+corrected hand in the foreground mask. Restoring the uncorrected
+hand over the replacement screen had undone the adjustment.
+
+For the drag we shortened the page travel to 512 pixels over 16 frame
+intervals. That put the finger's travel at about 494 units on the
+same tablet and left space before the top bar. A short contact shadow
+met the pad on the glass. Check the shadow as the finger lifts, then
+check the gesture at playback size. This was an edit to an existing
+take. A more convincing result in the edit cannot establish whether
+the next prompt will produce physical contact.
+
 **Check a revised design in every view.** Use one reference for the
 close-up, distant views and final frame. Compare the silhouette,
 position of small details and cable exit against it. Scrub through
@@ -938,6 +962,44 @@ time with the same references, words and duration.
 | Delivery | “She recognizes what he means. A short, bright acknowledgment while looking at him, then an easier, quieter phrase as she looks down.” | Compare the first response with the reference. Does the pitch change coincide with the glance, and is the acknowledgment spoken only once? |
 | Starting angle | “First frame already behind his right shoulder. His ear and shoulder stay at the far left. Hold that angle as he speaks. The entire display stays in view.” | The first syllable and the last share the same view. Nobody passes between the camera and the display. |
 | Vocal detail | “Room-distance conversation. One small inhale before the first answer. Quiet pauses after that. Let the listeners react with their eyes.” | Play the whole exchange. The pauses sound varied and each first consonant is intact. |
+
+### Check the speaker and the result through the last cut
+
+A reviewer heard a mechanical final line and spotted a still jaw in
+an over-the-shoulder shot. Listen to the last answer together with
+the preceding question. Then mute the clip and try to tell who spoke.
+Check the silhouette under the ear, the mouths in small call windows
+and the first visible reaction after the reply.
+
+In this revision a local speech model used short, transcribed samples
+from the existing fictional cast. We tested a bare closing sentence
+and several versions with a brief acknowledgment. The selected reading
+rose on the acknowledgment and settled on the action. We kept a
+preferred phrase from a previous recording by joining it after a
+separately recorded first word. Compare both sides of the splice for
+changes in room sound, intensity and pitch. Keep the full sentence
+if the join draws attention.
+
+For the close we found a shot of the same performer already saying
+the key words. We aligned the first open vowel, the pause, the final
+stressed word and the turn away. We estimated movement in the rear
+view and small inset from the voice track. These are approximate
+edits. A fresh native performance is a useful comparison when the
+face fills the frame.
+
+**Count frames after the last change.** The first export showed the
+completed text for just one frame. We moved the typing and its sound
+earlier to leave at least 25 frames at 24 fps for reading. For the first
+camera move we tracked the display corners and held the final
+composition for about 1.7 seconds. Check both at normal speed without
+pausing. Ask a new viewer to repeat what changed.
+
+Run each of these prompt tests separately on a future generation.
+
+| Variable | Wording to try | What to check |
+| --- | --- | --- |
+| Visible speech | “From behind his left shoulder, keep the line of his cheek and jaw visible. He asks the question while looking at the display. His jaw settles as the other person answers.” | The jaw moves through the stressed vowels and rests while the other person speaks. |
+| End of the move | “Follow the hand to the display in one smooth move. Come to rest as the page stops. Keep the four corners still through the reply and for one beat afterward.” | Review the screen edges against a fixed guide. Can the viewer read the result before the next cut? |
 
 ## Review before editing
 
