@@ -596,13 +596,74 @@ scaling for the whole picture. At contact the visible screen measured
 roughly 1.44 times as wide as tall, down from nearly twice as wide.
 Time the pressed state to contact and the confirmation to release.
 
-**Check the speaker's size through the turn.** Over the first 45
-frames of a separate reply, head width at eye level nearly doubled.
-Starting a little tighter and easing the framing wider during the
-approach reduced that growth to about 45% while preserving speech
-sync. For the next prompt, try “Keep both shoulders visible while
-she speaks. Move sideways at a steady distance. Pass her shoulder
-only when she looks down.” This wording still needs a test.
+**Watch the background during a turn.** In the first 45 frames of
+one reply, the speaker's head nearly doubled in width. A reframe
+reduced that growth to about 45% and kept the dialogue in sync, but
+stretching the margins made the wall ripple. The reviewer caught
+it during playback. Watch the edge of a window and the pattern on
+the wall for a full pass, then check the face. Discard a correction
+that distorts the room, even if the subject looks right in stills.
+
+### Direct a sideways move in two rooms
+
+The reviewer wanted a clear view of a speaker starting an action, a
+sideways move that reveals the result and a second speaker reacting
+in profile. We tested a single 16-second landscape generation with
+native sound. The references were two stills per speaker, a short
+video of both speakers in sequence and a mono voice sample in the
+same order. Both rooms needed distinct backgrounds.
+
+**Prompt the path and the framing together.** This condensed excerpt
+captures the camera instructions we tested.
+
+> Exactly one cut at nine seconds. Start two meters to the side of
+> the seated speaker at shoulder height. She faces right in profile.
+> Keep waist, elbows, hands and tabletop in view. The display is
+> nearly edge-on. She glances down and taps twice. Now walk sideways
+> in a wide curve around her chair, always two meters away. Fixed
+> 35 mm lens. Keep her seated at left and reveal both displays.
+> In the next room, begin at the side of the second speaker. During
+> his question, glide from profile to a three-quarter rear view.
+> Keep his cheek at far left and the large display at right.
+
+| Check | What the source actually did | How to use the finding |
+| --- | --- | --- |
+| Shot boundary | One cut at frame 218 of 384, about 9.08 seconds. | Check the actual boundary before timing a reply. A previous request for nine seconds cut at 8.33. |
+| First speaker | Started wide and held both arms in view. The lateral move began during the line. The head still grew slightly. | Preserve the original motion. Use a visible landmark such as both elbows in frame to judge distance. |
+| Finger contact | The glass was already partly visible on approach. A reach and a short flick read more clearly than two distinct taps. | Ask for a lift between contacts if the count matters. Prepare content for the first visible sliver of glass. |
+| Second speaker | Started nearly head-on, matching the group still. The useful side angle arrived about two seconds into this shot. | Start the question over the previous view and cut to the speaker on the important noun. The original arc can then play through. |
+| Room identity | Distinct seating areas gave way to very similar pale walls as both cameras turned. | Specify what the camera will discover at the end of each move, including materials, light direction and one fixed object. |
+
+**What the edit supplied.** The reviewer had found the pause after a
+button press too long. Starting speech about a third of a second after
+the state change let the action finish under the first words. We used
+one moving feed across two displays, drew controls on the smaller one
+and kept them there when the shared content changed. The backgrounds,
+screen graphics and timing adjustments were separate editing work.
+The full sequence has yet to receive viewer feedback.
+
+**Check changes in content separately from cuts.** In the 24 fps edit,
+the smaller display changed state on frame 303. The voice began around
+frame 311. The view changed on frame 332, continuing the same feed.
+Scene detection flagged both 303 and 332. Only the second was a cut.
+Pause one frame on either side and check the hand, bezel and desk.
+
+**When a room needs a revision**, save the approved performance and
+map the shots where the room appears, including small remote views.
+Here, one wall needed shelves and dark paneling, the other pale slats.
+We tracked the rear wall to the four corners of the fixed display
+and kept foreground people and furniture on a separate layer. A
+foreground shoulder still briefly hides the second speaker. To test
+a clearer path, put the camera on the open side of the chair and
+place the other listeners across the table in the starting reference.
+
+**Next controlled test.** A front-facing reference may have influenced
+the second starting angle. To test this, keep duration, words, sound,
+other references and reference order fixed. Replace just the second
+speaker's group still with a side view of the same people. Compare
+the first frame, the first spoken syllable and the first clear profile.
+Record the delay in frames and check that the voice and identity held.
+Repeat the comparison before generalizing from one pair of takes.
 
 ## Review before editing
 
