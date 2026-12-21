@@ -79,6 +79,12 @@ while metered spend remained zero. The receipt named the billing reason
 and supplied a reference number. Check those fields before interpreting
 a pending amount as the cost of a take. Keep account details private.
 
+At the start of a fresh window, the CLI once returned
+`server_sent_no_usage` before the first job. This left the allowance
+unknown. Check the account, the previous reset and outstanding jobs.
+If the reset has passed and no job is pending, submit one planned take
+and check usage again. An explicit rate limit still means wait.
+
 ### Compare several creative options across usage windows
 
 1. Lock the common visual test. Keep the format, runtime, key action and
@@ -306,7 +312,7 @@ A caption identified the location, but the audience wanted to follow
 the actors to a named destination. Repeated background props looked out
 of place when the viewpoint changed.
 
-**Directions for the next take.** These are tests awaiting review.
+**Directions tested in the follow-up.**
 
 | Keep or change | Prompt direction | Check on the first viewing |
 | --- | --- | --- |
@@ -319,6 +325,23 @@ of place when the viewpoint changed.
 If an existing insert already reads well, keep its source frames and sound.
 Spend the new generation on the approach and ending. Check continuity of
 wardrobe, lighting and motion on either side of the reused footage.
+
+**What happened in a 16-second take at 24 fps**
+
+- “Use the references for faces and wardrobe only. Replace both
+  backgrounds.” Both approaches changed as directed. Furniture from
+  one reference returned in a reverse angle. Inspect every angle,
+  including the background within any picture in the shot.
+- “Follow from behind. From the hallway, let us read the name on the
+  glass door at eye level.” The name was readable for about 12 frames
+  as someone stepped aside. Leave a clear sight line before the turn.
+- Cuts requested at 8, 11.5 and 14.5 seconds landed at 6.75, 10.13 and
+  13.29. The last glance held for 65 frames. Find the actual cut and
+  the first audible syllable before timing inserts or subtitles.
+- “Leave the top edge bare with a strip of clear wall above.” This
+  worked in both angles. To attach an object in post, track a corner
+  for horizontal motion and fit a line to the brightness change along
+  that edge for height and tilt. Check the contact shadow in motion.
 
 ## Review before editing
 
