@@ -741,6 +741,35 @@ changed its color briefly on contact. The page appeared four frames
 later. Watch muted at normal speed. Can someone name the control,
 say who used it and point to the result?
 
+**Check what the finger moves.** In a later review both screens
+scrolled together, yet the viewer saw the page moving on its own.
+The fingertip traveled mostly sideways while the text rose and
+continued moving as the hand withdrew. The viewer also saw the tap
+miss its target. Check the press and the drag separately.
+
+1. Hide the graphics and straighten the glass using its four corners.
+   Mark the center of the finger pad at contact. Restore the toolbar
+   and check the mark against the button through the press and lift.
+   Give the finger time to leave the control before touching the page.
+2. Pick a word beside the pad when the drag starts. On the straightened
+   screen the word should stay beside it through the stroke. Compare
+   direction and distance. Scale travel by the height of the visible
+   page, excluding the toolbar. Here a 720-pixel image filled 695 pixels
+   of the tablet layout, so a 584-pixel scroll moved the finger target
+   about 564 pixels (584 × 695 / 720).
+3. In this edit we isolated the moving hand and sleeve and adjusted
+   their path. One motion curve drove the finger and both copies of
+   the page over 13 frame intervals at 24 fps, about 0.54 seconds.
+   We held the page still on release. Check the cuff, fingertip and
+   bezel at full size, then play the gesture at normal speed on mute.
+
+**Check a revised design in every view.** Use one reference for the
+close-up, distant views and final frame. Compare the silhouette,
+position of small details and cable exit against it. Scrub through
+entrances and camera moves for brief glimpses of the earlier design.
+In this edit we projected the supplied artwork into existing footage
+and copied the approved audio unchanged.
+
 **Inspect moving edges twice.** A bright line along a jaw was already
 in the source. A separate hand defect appeared as the replacement
 background crossed a moving sleeve. Compare three consecutive frames
@@ -772,6 +801,7 @@ time with the same references, words and duration.
 | Variable | Wording to try | Pass condition |
 | --- | --- | --- |
 | Touch | “Her index finger approaches the lower center of the glass, rests against it for a beat, then lifts clear. The wrist stays in view.” | A viewer can pick one contact frame before any graphics are added. |
+| Swipe after a tap | “Lift your finger clear after the press. Touch the page just above the controls and slide straight toward the top edge. Lift before reaching the rim. Keep the wrist and both screens in view.” | With the graphics hidden, a viewer can identify two separate contacts and trace an upward stroke on the glass. |
 | Remote camera | “Fixed camera just below the center of the display, facing both people across the table. Both look just above the lens. Listen for two beats, say the quoted reply once, then return to the paper.” | Both faces remain visible from the same position before, during and after the reply. |
 | Delivery | “She recognizes what he means. A short, bright acknowledgment while looking at him, then an easier, quieter phrase as she looks down.” | Compare the first response with the reference. Does the pitch change coincide with the glance, and is the acknowledgment spoken only once? |
 | Starting angle | “First frame already behind his right shoulder. His ear and shoulder stay at the far left. Hold that angle as he speaks. The entire display stays in view.” | The first syllable and the last share the same view. Nobody passes between the camera and the display. |
