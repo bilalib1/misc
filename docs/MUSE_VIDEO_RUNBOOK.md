@@ -371,6 +371,20 @@ until the first figure was gone. For a fresh prompt, try “Cut when the
 panel covers the lens. Open the next shot inside.” This last instruction
 is a proposed test.
 
+### Test a rhythm against visible contact
+
+Try “Strike two different bars half a second apart. One low note, then
+a higher one. Start each note at contact. Let the second ring out.”
+At 24 fps the two attacks were 11 frames apart. Both fell within one
+frame of visible contact. The later finger gesture was less exact.
+The model cut to a direct view of the action despite a request to see
+it indirectly. This helped readability but changed the shot plan.
+
+Compare the frame of contact with the start of each waveform spike.
+Listen through the decay and the next line. In this take the last word
+landed so late that shortening the final audio fade from about 260 ms to
+110 ms preserved the ending. Choose the fade after listening.
+
 ## Review before editing
 
 Watch the full take muted, then listen with picture. Check the beginning,
