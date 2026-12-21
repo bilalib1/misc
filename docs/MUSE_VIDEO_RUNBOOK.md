@@ -440,6 +440,45 @@ graphics, cursor, confirmation and short tones were added in post. The
 30-second edit also reused earlier footage. Keep these contributions
 separate when assessing the model.
 
+### Match one swipe across two screens
+
+A viewer wanted to see the work happen on both screens. In one
+16-second take, Muse produced a clear single swipe and two usable
+teal surfaces. It also tilted up and cropped the far screen despite
+the request for a still camera and four visible corners.
+
+Try this wording for the insert.
+
+> A landscape tablet sits below a larger display. Leave a strip of
+> wall between them. Both screens have a solid flat teal display for
+> later compositing. One index fingertip touches the bottom third of
+> the tablet glass, drags up in one deliberate smooth swipe to the
+> upper third, lifts off and withdraws. One upward swipe.
+
+1. Check the entire hand path before designing the graphics. Inspect
+   the top of the far screen, the near bezel and the knuckles at full
+   reach. The edit needed a wider view and an extension above the
+   source frame. For the next test, ask for visible wall above the
+   far display and a hand's width of table below the near one.
+2. Measure the fingertip relative to the moving glass. In this source
+   at 24 fps, the drag started around frame 142 and slowed near 164.
+   In the edit the page coasted to a stop at 178. Recheck the timing
+   on each take. A fixed delay from the cut can make a page move
+   before contact.
+3. Render the page once per frame. Map that same image to both screen
+   planes, then restore the hand over the near copy. Match brightness
+   and focus separately. Pause mid-swipe and compare the same line
+   against both top edges. Check again as the hand lifts.
+4. Show what the other person sees. Let them ask for one specific
+   change. Time the visible edit to the key taps, then hold the result
+   long enough to read on mute before cutting to the reply.
+
+The gesture, speech and key taps came from Muse. The synchronized
+pages and visible revision were made in the edit. For voice continuity
+we supplied a short clip of the previous exchange, identified the two
+voices in order and asked for “cadence and timbre only.” All four new
+lines survived in this test. Listen across the splice to judge the match.
+
 ## Review before editing
 
 Watch the full take muted, then listen with picture. Check the beginning,
