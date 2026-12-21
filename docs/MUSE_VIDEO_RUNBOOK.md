@@ -60,6 +60,7 @@ Check the actual settings again before using **Send**.
 
 | What you see | What to do |
 | --- | --- |
+| Input video too short | Check the **reference** duration separately from the requested output. Muse rejected a 3.2-second reference and specified a four-second minimum. A 4.25-second version of the same movement passed for a ten-second output. |
 | Subscription rate limit | Check both the current window and the weekly allowance with `muse usage`. Write down the reset time. Keep the prompt fixed for the next available window. |
 | Playground says **Queued** | Follow that shot until it succeeds or fails. One request moved from Queued to a billing error in seconds. A queue entry alone does not confirm generation. |
 | **Try again** appears | Read the error on the shot and check History. If the outcome is unclear, check for an existing job or output before resubmitting. |
@@ -563,8 +564,45 @@ found the flare and rapid alternation distracting. We reduced the rays
 around the moving highlight, kept the sound, let each entrance play
 through and showed one tap. Starting the reply over the listener's
 reaction saved a separate close-up. The same 32.5-second runtime went
-from 14 cuts to eight. The comparison changed several variables and
-still needs viewer feedback.
+from 14 cuts to eight. The reviewer liked the result overall and
+singled out the remaining cut before contact, a fast push toward the
+speaker and a close-up that made the display look unusually wide.
+
+### Follow one person from a walk to a precise action
+
+Decide which movement must play without a cut. In one ten-second
+landscape test, four stills established the opening detail, doorway,
+group and lead. A silent video supplied the approach. The most useful
+part of the prompt described where to move as the person sat down.
+
+> It's only two steps to his chair. As he lowers himself, arc around
+> his right side. Keep his shoulder in the foreground. Tilt down
+> along his forearm to the upright tablet. Keep all four corners and
+> a margin of desk in view. Settle before contact. At about eight
+> seconds, he taps the center once and withdraws his hand. Hold
+> another beat. The glass stays a flat dark teal throughout.
+
+**Check continuity twice.** The approach looked smooth, but stepping
+through frame 109 at 24 fps revealed a jump from the doorway to the
+chair. The sit, reach, tap and withdrawal stayed together. We hid the
+earlier angle change behind a passing door frame in the edit. If the
+whole shot must be unbroken in the source, try starting two steps
+from the chair and leaving the hallway out of the prompt.
+
+**Keep the device in proportion.** Track the four inner edges of the
+bezel and project a single interface onto their intersections. Keep
+the finger in front using the color of the blank glass. Use uniform
+scaling for the whole picture. At contact the visible screen measured
+roughly 1.44 times as wide as tall, down from nearly twice as wide.
+Time the pressed state to contact and the confirmation to release.
+
+**Check the speaker's size through the turn.** Over the first 45
+frames of a separate reply, head width at eye level nearly doubled.
+Starting a little tighter and easing the framing wider during the
+approach reduced that growth to about 45% while preserving speech
+sync. For the next prompt, try “Keep both shoulders visible while
+she speaks. Move sideways at a steady distance. Pass her shoulder
+only when she looks down.” This wording still needs a test.
 
 ## Review before editing
 
