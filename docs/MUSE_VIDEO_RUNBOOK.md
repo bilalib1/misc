@@ -127,7 +127,9 @@ to stop. Use the interruption to motivate the change in expression.
 
 - **0–3 s** — Start mid-action. The speaker looks up and asks a short question.
 - **3–6 s** — Let them lean closer, recognize something and respond quietly.
-- **6–10 s** — Write a breath and a release of the prop between two thoughts.
+- **6–10 s** — Let the person release the prop between thoughts. Use
+  one audible breath here only if the action calls for it. Listen for
+  repeated breaths when several clips play in sequence.
   In one take the model allowed nearly two seconds of silence before the
   decisive line. The first ten seconds carried 18 spoken words.
 - **10–16 s** — Use four or five words while the observer turns toward the
@@ -631,7 +633,7 @@ captures the camera instructions we tested.
 | Shot boundary | One cut at frame 218 of 384, about 9.08 seconds. | Check the actual boundary before timing a reply. A previous request for nine seconds cut at 8.33. |
 | First speaker | Started wide and held both arms in view. The lateral move began during the line. The head still grew slightly. | Preserve the original motion. Use a visible landmark such as both elbows in frame to judge distance. |
 | Finger contact | The glass was already partly visible on approach. A reach and a short flick read more clearly than two distinct taps. | Ask for a lift between contacts if the count matters. Prepare content for the first visible sliver of glass. |
-| Second speaker | Started nearly head-on, matching the group still. The useful side angle arrived about two seconds into this shot. | Start the question over the previous view and cut to the speaker on the important noun. The original arc can then play through. |
+| Second speaker | Started nearly head-on, matching the group still. The useful side angle arrived about two seconds into this shot. | Check the last angle before keeping the whole move. In review, the viewer preferred starting behind one shoulder and staying there. |
 | Room identity | Distinct seating areas gave way to very similar pale walls as both cameras turned. | Specify what the camera will discover at the end of each move, including materials, light direction and one fixed object. |
 
 **What the edit supplied.** The reviewer had found the pause after a
@@ -640,7 +642,10 @@ the state change let the action finish under the first words. We used
 one moving feed across two displays, drew controls on the smaller one
 and kept them there when the shared content changed. The backgrounds,
 screen graphics and timing adjustments were separate editing work.
-The full sequence has yet to receive viewer feedback.
+The viewer caught a second problem at playback speed. The display
+showed the group that had just touched it. The correct destination
+was the people at the other end. A continuous feed can still give
+the wrong impression about who is looking at whom.
 
 **Check changes in content separately from cuts.** In the 24 fps edit,
 the smaller display changed state on frame 303. The voice began around
@@ -653,9 +658,10 @@ map the shots where the room appears, including small remote views.
 Here, one wall needed shelves and dark paneling, the other pale slats.
 We tracked the rear wall to the four corners of the fixed display
 and kept foreground people and furniture on a separate layer. A
-foreground shoulder still briefly hides the second speaker. To test
-a clearer path, put the camera on the open side of the chair and
-place the other listeners across the table in the starting reference.
+foreground shoulder briefly hid the second speaker during the arc.
+The reviewer wanted the view from behind one side of the speaker
+from the start. If the point is to read the result, a shoulder at
+the edge of the frame can establish the viewer's position immediately.
 
 **Next controlled test.** A front-facing reference may have influenced
 the second starting angle. To test this, keep duration, words, sound,
@@ -664,6 +670,76 @@ speaker's group still with a side view of the same people. Compare
 the first frame, the first spoken syllable and the first clear profile.
 Record the delay in frames and check that the voice and identity held.
 Repeat the comparison before generalizing from one pair of takes.
+
+### Check a tap, the remote view and the next action together
+
+In a 24 fps edit assembled from multiple Muse Video 2 takes, a viewer
+flagged the aim and depth of a tap, an unexplained screen change,
+moving outlines around people and repeated mouth sounds. These were
+different problems. Compare the untouched take with the edit before
+deciding what belongs in the next prompt.
+
+**Find contact in the coordinates of the glass.** Track the four
+corners, map the fingertip back onto a flat copy of the screen and
+mark its position through approach, contact and withdrawal. In this
+take the finger pad reached about 49% across and 43% down the screen.
+The button was centered 53% down. Its pressed state started on source
+frame 196, four frames after the clearest contact, about 167 ms late.
+The revision centered the button 45% down, showed pressure at 192
+and changed the view as the finger lifted. Verify with the controls
+hidden first. The apparent top of a finger moving toward the camera
+can move past a button even when the pad is still over it. These
+measurements describe one take. Recompute them on the next.
+
+**Name the two sides before building the screens.** Write down who
+touches the glass, who appears in the main view and who acts next.
+Check the opening detail, the small live view and the wide shot
+against the same room reference. For a move through a screen, enlarge
+just the remote picture's four corners toward the frame edges. Let the
+controls travel out of view with the bezel. Sample the full-resolution
+remote footage throughout the move. Enlarging the finished tablet
+image makes faces soft. Check that the same person keeps moving as
+the picture fills the frame.
+
+Two checks caught problems that a single still missed. A side view
+of both listeners reached full frame smoothly, but the next angle
+made a laptop disappear. A front view of one listener lowering a
+sheet of paper and looking up provided a reason to cut to her reply.
+Later, an inset pulled five frames from the wrong side of a source
+cut. Step through the first and last frames of every inset, including
+any handles used for retiming. A full-frame scene detector can miss
+a change confined to a small corner.
+
+**Show the second action before its result.** In the source the hand
+reached across reflective glass. The edit originally dissolved into a
+new page without a clear press. The revision put a high-contrast control
+on the finger's path, changed its appearance under the finger, then
+showed the page four frames later. Watch muted at normal speed. Can
+someone name the control, say who used it and point to the result?
+
+**Inspect moving edges twice.** A bright line along a jaw was already
+in the source. A separate hand defect appeared as the replacement
+background crossed a moving sleeve. Compare three consecutive frames
+with the new wall disabled, then enabled. If the edge only breaks in
+the edit, keep the hand and glass out of the wall mask. Follow the
+gesture until its effect is clear on both screens. Then it is safe
+to reframe on the result before a problematic head turn.
+
+**Listen to the joined dialogue.** Breaths that sounded natural in
+isolation accumulated between turns. Mark the first consonant of
+each line and lower the close microphone sound in the gaps. Leave
+continuous room tone or music underneath. Listen once on headphones
+for repeated clicks and once on speakers for clipped word beginnings.
+
+These changes were made in post with existing footage. The following
+are separate prompt tests for future generations. Try one change at a
+time with the same references, words and duration.
+
+| Variable | Wording to try | Pass condition |
+| --- | --- | --- |
+| Touch | “Her index finger approaches the lower center of the glass, rests against it for a beat, then lifts clear. The wrist stays in view.” | A viewer can pick one contact frame before any graphics are added. |
+| Starting angle | “First frame already behind his right shoulder. His ear and shoulder stay at the far left. Hold that angle as he speaks. The entire display stays in view.” | The first syllable and the last share the same view. Nobody passes between the camera and the display. |
+| Vocal detail | “Room-distance conversation. One small inhale before the first answer. Quiet pauses after that. Let the listeners react with their eyes.” | Play the whole exchange. The pauses sound varied and each first consonant is intact. |
 
 ## Review before editing
 
