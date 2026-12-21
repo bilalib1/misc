@@ -117,6 +117,61 @@ The speaker started around 0.42 s, glanced away during a pause from
 the smile. Two transcripts disagreed about “were a pair.” Listening
 resolved it. Preserve the response after the words when trimming.
 
+## Match a speaker across new dialogue
+
+Two eight-second, 9:16 Muse Video 2 takes used the same two lines and the
+signed-in Muse Code subscription. The first used two stills. The reviewer
+felt the face and voice differed from the recording.
+The second added a third still, a speaking clip and a voice sample. It also
+matched the original setting and clothing and gave more precise directions
+for delivery. The reviewer liked the resemblance and flagged the eyes,
+shoulders and arms. Several inputs changed together, so the comparison
+cannot tell us which change mattered most.
+
+### Give each reference a job
+
+| Tool argument | Inputs in the second take | How to use them in the prompt |
+| --- | --- | --- |
+| `reference_image_paths` | Three stills in order | Use `@Image1` for posture, clothes and surroundings. Use `@Image2` and `@Image3` for three-quarter and front views of the face. |
+| `reference_video_paths` | 4.3 s of speech, cropped to 720 × 720 at 24 fps | Use `@Video1` for the way the eyes, cheeks and lips move through a phrase and a smile. Keep the mouth visible and crop out interface text. |
+| `reference_audio_paths` | 16.8 s of the same speaker, mono 44.1 kHz WAV | Use `@Audio1` for tone, vowels and cadence. Quote the new words separately. |
+
+Check the exported tool call for all three arrays and their order. Place
+the delivery cue beside the words it affects. Adapt this example to the
+inflection you hear in the sample.
+
+> She glances up from her work. Match the voice and cadence of `@Audio1`
+> and the facial movement in `@Video1`. “I thought we were done.” A quick
+> pickup, a lift on “thought” and a soft fall on “done.” Her hands stop.
+> She smiles before asking, “One more?” Speak only the two quoted lines.
+
+Listen to the source and the new take back to back before adding music.
+In this comparison the first delivery sounded lower and flatter. The
+second had more pitch movement, especially as the speaker smiled. Check
+where the stress lands, how the last vowel trails off and whether breath
+and lip movements agree with the sound.
+
+### Refine a take the reviewer likes
+
+1. **Compare the same pose.** Match camera height, head turn and arm
+   position before judging proportions. The second take looked down at the
+   speaker even though the prompt asked for eye level. Check the actual
+   framing against the wider reference.
+2. **Keep the performance.** The reviewer approved a third cut made locally
+   from take two. Tracked adjustments reduced iris brightness and eyelid
+   opening, rounded the shoulders slightly and tapered the upper arms.
+   Compare identical frames side by side. Watch a blink, a sideways glance
+   and a turn at normal speed for changes in eye color or moving edges.
+3. **Verify the edit.** Both cuts kept the same 180 frames of action over
+   7.5 seconds at 24 fps. A one-frame caption discrepancy appeared during a
+   fade. Aligning the picture and overlay time bases before compositing
+   fixed it. The two exports had identical AAC audio. To verify this on
+   another edit, set `clip` to each export in turn and compare the hashes.
+
+```sh
+ffmpeg -v error -i "$clip" -map 0:a:0 -c:a copy -f hash -hash sha256 -
+```
+
 ## Intercut two groups without losing track of the cast
 
 For a fast sequence, move the setup into physical actions. In one 14-second
