@@ -405,6 +405,41 @@ at 8 seconds landed between 6.75 and 8.29 seconds. Treat timestamps
 as planning guides. Find the transition in each output before
 reusing inserts.
 
+### Extend an approved opening into a working conversation
+
+A viewer liked the staging but heard the short answer as robotic.
+The revision kept the successful footage and gave the speakers a
+problem they could solve together. In a 16-second source, six alternating
+turns fit after a 2.75-second moving detail. All six survived. The last
+word finished at the boundary, so leave extra quiet time in future takes.
+
+1. Use an object still for the insert and one frame from the approved
+   footage for each group. Bind each reference to its own shot. Try
+   “Start on the surface texture. Glide past the highlight. Pull back
+   until the whole object and its support are visible.” State what
+   belongs directly above and below it. Check those relationships in
+   the wide views too.
+2. Record the exchange in one generation. Try “One person is setting
+   down a page as they answer. Their eyes stop on a detail. The other
+   person glances down, fixes it, then looks up for confirmation.
+   Quick handoffs, words run together, neither voice projects.” Give a
+   speaker something specific to notice in place of a line of praise.
+3. Request clean, full-frame views of the people. In the edit, let
+   their picture shrink into a corner as the work comes into view.
+   Keep one timeline for the editable detail across every angle. Show
+   the mistake before the listener names it, change it on the audible
+   action, then hold the corrected state through the reply. Verify the
+   change is legible on mute and clear of foreground shoulders.
+4. Listen to the quiet spaces on headphones. A loop that sounded like
+   room tone in isolation repeated a breath under the ending. Replace
+   it with a clean section and overlap the fades. Cut directly between
+   two text-heavy frames if a dissolve makes the words collide.
+
+The moving detail and voices came from Muse. The change of view, legible
+graphics, cursor, confirmation and short tones were added in post. The
+30-second edit also reused earlier footage. Keep these contributions
+separate when assessing the model.
+
 ## Review before editing
 
 Watch the full take muted, then listen with picture. Check the beginning,
