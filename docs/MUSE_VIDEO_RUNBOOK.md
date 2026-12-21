@@ -1,0 +1,218 @@
+# Muse Video 2 runbook
+
+Use this guide to generate a clip with native sound, check what Muse actually
+produced and decide what to change on the next take. The examples focus on
+natural speech and handheld footage. The same review loop applies to other
+styles. The timing and audio measurements below come from individual takes.
+Use them as starting points.
+
+## Generate one take
+
+1. Decide what the viewer should see, hear and understand by the last frame.
+   Pick a visible test for the hardest part. For example, can you see the
+   speaker recognize someone before they say the person's name?
+2. Choose the **generated duration** and **aspect ratio**. Reserve extra time
+   in the final edit for any title or closing frame. Tested examples include
+   a five-second 9:16 selfie and a 16-second 16:9 conversation.
+3. Start in a new working folder. Check the account and usage allowance.
+   The commands below use a signed-in Muse Code subscription on macOS.
+   Unsetting the key variables for this command keeps the subscription
+   session separate from API billing.
+
+```sh
+mkdir take-01 && cd take-01
+env -u META_API_KEY -u MUSE_API_KEY ~/.local/bin/muse usage
+env -u META_API_KEY -u MUSE_API_KEY ~/.local/bin/muse --disable-shell --approval-mode untrusted --approval-judge off --contributor-mode off
+```
+
+4. Give Muse Code a tool instruction followed by the creative prompt. Replace
+   the brackets. Check the proposed operation and approve one generation.
+
+> Generate exactly one clip using only the built-in video_generation tool,
+> operation generate, duration [seconds], ratio [aspect ratio], Muse Video 2
+> with native audio. Use the following prompt verbatim. Preserve the quoted
+> words and shot order. Wait for this job and report the saved MP4 path.
+> On failure, report the error and stop. Do not retry.
+
+5. Check the saved file and run `muse usage` again. If a job already exists,
+   check that job before submitting another. A rate-limit response alone
+   does not establish which duration will work. Changing duration and
+   waiting longer at the same time makes the cause hard to isolate.
+6. To verify the prompt, run the following command in that take's folder.
+   Find the `video_generation` call and compare `args.prompt`, `duration`,
+   `ratio` and any reference inputs to the request. Record the actual
+   arguments. Keep the export, credentials and media out of the runbook.
+
+```sh
+~/.local/bin/muse export --last --redacted --out session.json
+```
+
+See Meta's [video generation guide](https://dev.meta.ai/docs/muse-code/video-generation),
+[sign-in guide](https://dev.meta.ai/docs/muse-code/auth) and
+[subscription allowances](https://dev.meta.ai/docs/muse-code/subscriptions).
+
+## Prompt a natural conversation
+
+A reviewer rated both picture and audio highly on a 16-second, 16:9
+text-only take. Muse generated the performance, voice and room sound
+together. No face reference, voice sample or dubbing was used. These are
+the reusable phrases from that take, in prompt order. Several choices
+changed together, so their individual effects remain open questions.
+
+| Direction | Wording to try | Playback check |
+| --- | --- | --- |
+| Observer | “A single unbroken 16-second ordinary handheld phone recording with live sound, landscape” followed by who holds the phone, where they sit and why they save the moment. | Is the viewpoint plausible throughout? |
+| Speaker | “Sincere, quiet. Only the woman sitting beside us speaks.” Give the listener a visible response. | Can you tell who is speaking without captions? |
+| Framing | “three-quarter view from an arm's length away, both eyes and lips visible” | Can you see the eyes shift and the lips close on M, B or P? |
+| Light and depth | “Soft uneven afternoon light across her face from a window on her left, natural shine on her nose, fine creases under her eyes, real shadow beneath her chin.” Name objects that remain visible behind her. | As the head turns, look for moving highlights, cheek shadow and movement relative to the background. |
+| Camera | “Ordinary phone lens, subtle hand drift, a little motion blur, automatic exposure adjusting as she leans forward. No portrait blur, retouching, studio lighting, smooth camera moves or color grade.” | Does the background stay legible? Are skin and hair detailed in motion? |
+| Voice | “her own low, slightly grainy, conversational American voice, the little intake of breath and movement of her cheeks, throat and lips in sync with each word” | Does the breath match the visible effort? Does the voice change with the smile? |
+| Sound | “Live phone mic perspective throughout, close voice, paper rustle, quiet distant traffic” followed by the sounds to omit. | Does the voice remain at a believable distance as the phone moves? |
+
+### A reusable 16-second structure
+
+Keep the physical directions beside the words they affect. Choose one
+thing the speaker is already doing with their hands. Give them a reason
+to stop. Use the interruption to motivate the change in expression.
+
+- **0–3 s** — Start mid-action. The speaker looks up and asks a short question.
+- **3–6 s** — Let them lean closer, recognize something and respond quietly.
+- **6–10 s** — Write a breath and a release of the prop between two thoughts.
+  In one take the model allowed nearly two seconds of silence before the
+  decisive line. The first ten seconds carried 18 spoken words.
+- **10–16 s** — Use four or five words while the observer turns toward the
+  listener. Give the listener one readable action. Let the last few seconds
+  play without speech. Specify what should still be visible at the end.
+
+This is an adaptable example. Substitute the setting, speaker, gesture and
+dialogue together so they make sense in the new scene.
+
+> A single unbroken 16-second handheld phone recording with live sound,
+> landscape. A friend is sitting beside an adult potter after the first
+> firing in a shared studio. Only the potter speaks.
+>
+> Open at arm's length in three-quarter view. Both eyes and lips visible.
+> Uneven window light skims one cheek. Dust on her sleeve, shelves of clay
+> bowls behind her in focus. Ordinary phone lens, a little hand drift.
+>
+> 0–10 seconds. She's rubbing clay off her thumb. She spots something on
+> the bench. In her own quiet, slightly raspy voice, “Wait. Is that the one
+> that cracked?” She leans closer. “You kept it.” A tiny breath. Her hand
+> goes still. “I thought we lost it.”
+>
+> 10–16 seconds. As she whispers “Look at that blue,” the same phone turns
+> toward her friend lifting a repaired blue bowl into the sunlight. Hold on
+> the glaze catching the light. Close phone mic, a sleeve brushing the
+> bench, distant street noise. No other speech, music, titles or subtitles.
+
+### A tested five-second selfie prompt
+
+For the original five-second, 9:16 text-only test, use the prompt below.
+The fixed phone leaves the speaker free to use both hands.
+
+> Single uninterrupted casual front-camera phone clip, as if recorded to send a friend. An adult South Asian woman in a plain faded T-shirt sits on the edge of an unmade bed, a little off center, with a laundry basket partly visible. The phone is propped at dresser height and stays still, with ordinary phone sharpness and subtle auto-exposure, natural skin texture, a few loose hairs, and the background legible. Soft afternoon window light falls unevenly across her face. She holds one plain sock near her chest, clocks it with a quick sideways glance, then makes eye contact with the lens. She says this exact line aloud in relaxed conversational English, starting almost immediately and finishing before the cut: “Wait, these were a pair this morning. How do I always lose one?” Put a tiny natural beat between the two sentences and let the last word land with a quick, embarrassed half-smile. Keep her mouth visible and synced to the spoken syllables. Audio sounds like the phone's mic in a quiet room, with a little room tone and cloth rustle. No music, captions, graphics, cuts, beauty filter, studio lighting or ad delivery.
+
+The speaker started around 0.42 s, glanced away during a pause from
+2.24–2.75 s and finished speaking around 3.97 s. The last second held
+the smile. Two transcripts disagreed about “were a pair.” Listening
+resolved it. Preserve the response after the words when trimming.
+
+## Intercut two groups without losing track of the cast
+
+For a fast sequence, move the setup into physical actions. In one 14-second
+landscape test, two groups of two and three stayed recognizable across
+seven shots. Each lead spoke only two words near the end. The sequence
+remained clear on mute. This is evidence from one generation.
+
+### Prompt pattern
+
+1. **State the edit.** “Full-frame landscape shots intercut with simple
+   hard cuts. Never split screen.” Say which event unlocks the first line
+   of dialogue. Name two or three sounds that can carry the opening.
+2. **Give the model a cast list.** “Exactly five adults total, keep their
+   faces and clothes the same throughout.” Then give each group a count,
+   a lead with a distinctive silhouette and color, and one short cue for
+   each supporting person. Anchor each location with its own light, surface
+   and background. Keep the same labels in later shots.
+3. **Repeat the action in a second location.** “Two matching tight
+   close-ups” followed by the first person's sleeve, object and gesture.
+   Repeat that sentence for the second person with their sleeve and
+   surroundings. Specify the object's state before contact and after
+   release. Keep one action per shot.
+4. **Assign each line to a visible face.** Specify who is in the foreground,
+   who faces the lens, which person speaks and what the silent listener
+   does. Repeat the headcount after a reverse angle. Put the voice cue next
+   to the quote. Give the second speaker a physical response before replying.
+
+### What to verify
+
+| Test | Result from the 14-second take | Editing decision |
+| --- | --- | --- |
+| Shot order | Five time ranges produced seven shots, including an extra cut during an entrance. | Treat time ranges as guidance. Find the actual cuts before changing the order. |
+| Matched actions | The requested 6–8 s pair of inserts occupied 5.42–8.42 s. Contact occurred near 6.2 and 7.5 s. | Align the object in both frames. Cut on the gesture and keep the sound of contact attached to its source. |
+| Speech | The spoken phrases began near 10.2 and 12.4 s. A transcript assigned the first phrase a start time of zero. | Listen to each phrase, check the mouth and confirm the onset against the waveform before captioning. |
+| Continuity | Clothing and group counts held. A small accessory appeared only in a reverse angle. | Compare the same person across views, including the back of the head and reflections. |
+| Typography | Lettering through glass faced away from the viewer. A small label faced the person using the object. | Check orientation from the audience's viewpoint. Add required names in the edit. |
+
+Choose a different structure when the performance depends on a single
+person's hesitation. The continuous take leaves more room for a breath.
+The intercut approach makes parallel actions easier to compare.
+
+## Review before editing
+
+Watch the full take muted, then listen with picture. Check the beginning,
+the key action, the first frame after any cut and the ending. A transcript
+helps find the words. It cannot establish whether the voice fits the face.
+
+| Problem | What to inspect | One change to test |
+| --- | --- | --- |
+| Face looks waxy | Pause on a head turn. Look at the eyes, cheek shadow and hairline. | Replace general praise for realism with one uneven light source and visible background detail. |
+| Voice sounds detached | Watch a breath, a lip closure and a change of expression. | Put the voice description and physical cue immediately before the quoted phrase. |
+| Delivery feels staged | Look for people waiting to speak or reacting in unison. | Give one speaker a task and one listener a silent response. |
+| Ending feels empty | Ask what changed for a particular person. | Replace the final explanation with an action that shows the consequence. |
+| An object changes too early | Compare the frame before contact with the first frame after release. | Describe the starting state, contact and resulting state separately. |
+| Important detail blurs in a pan | Check how long it is legible at normal speed. | Hold on it before moving or add a separate insert in the edit. |
+| Last phrase sounds like a question | Listen to the final stressed syllable. | Try one complete declarative sentence in place of two fragments. |
+
+### Local checks
+
+These examples use FFmpeg, FFprobe and an optional local Whisper CLI.
+Set the input path and speech model path for your machine. A 4 × 8 sheet
+at two frames per second covers 16 seconds. Add rows for longer takes.
+
+```sh
+clip=take.mp4
+ffprobe -v error -show_entries stream=codec_type,width,height,duration,r_frame_rate,sample_rate,channels -of compact "$clip"
+ffmpeg -v error -xerror -i "$clip" -f null -
+ffmpeg -v error -i "$clip" -vf 'fps=2,scale=320:-2,tile=4x8:padding=2' -frames:v 1 overview.jpg
+ffmpeg -hide_banner -i "$clip" -vf "select='gt(scene,0.22)',showinfo" -an -f null - 2>&1 | tr '\r' '\n' | grep 'pts_time:'
+ffmpeg -hide_banner -i "$clip" -af 'ebur128=peak=true' -f null - 2>&1 | tail -14
+ffmpeg -v error -i "$clip" -vn -ac 1 -ar 16000 speech.wav
+whisper-cli -m "$HOME/.cache/whisper/ggml-small.en.bin" -l en -ml 27 -sow -ojf speech.wav
+```
+
+The scene filter reports candidate cut times. A fast camera move can
+trigger it and a match cut can escape it. Check the frames just before
+and after each candidate.
+
+### Finish and verify
+
+- Set caption boundaries from the recorded voice and waveform. In one test,
+  transcription began at zero while speech began at 2.2 s. Place exact
+  typography in the edit and check it against faces and hands.
+- Measure each source. The well-received take measured −25.5 LUFS integrated
+  and −12.1 dBFS true peak. The edit raised both channels 8 dB and faded
+  the last 0.24 s of sound. Another source peaked at −0.9 dBFS and the
+  same gain would have clipped. Listen again and remeasure the export.
+- Verify duration, both streams, clean decode and the last frame. Show one
+  take at a time. Record the reviewer's feedback separately from your
+  observations before deciding whether to spend another generation.
+
+## Keep a useful experiment log
+
+Keep project-specific prompts and files with their project. In this guide,
+retain only reusable observations. For each comparison, record the model,
+access route, input types, duration, ratio, take count, usage change and
+one variable under test. Note the observed timing, what changed in the
+edit, what the reviewer said and a visible pass condition for the next
+take. Repeat a result before treating it as a dependable control.
