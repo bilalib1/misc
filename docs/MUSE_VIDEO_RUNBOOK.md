@@ -51,6 +51,27 @@ See Meta's [video generation guide](https://dev.meta.ai/docs/muse-code/video-gen
 [sign-in guide](https://dev.meta.ai/docs/muse-code/auth) and
 [subscription allowances](https://dev.meta.ai/docs/muse-code/subscriptions).
 
+### When a take fails before generation
+
+Save the prompt, duration, aspect ratio and reference order before leaving
+the page. In one Playground session the failed shot appeared in History,
+but a reload cleared the entry and reset the duration from 16 to 10 seconds.
+Check the actual settings again before using **Send**.
+
+| What you see | What to do |
+| --- | --- |
+| Subscription rate limit | Check both the current window and the weekly allowance with `muse usage`. Write down the reset time. Keep the prompt fixed for the next available window. |
+| Playground says **Queued** | Follow that shot until it succeeds or fails. One request moved from Queued to a billing error in seconds. A queue entry alone does not confirm generation. |
+| **Try again** appears | Read the error on the shot and check History. If the outcome is unclear, check for an existing job or output before resubmitting. |
+| Billing verification fails | Check the account banner as well as the saved method and spend limit. In a test, the method saved successfully while a temporary hold still failed. Changing the prompt cannot resolve that failure. |
+
+Treat a switch to pay-as-you-go as a separate spending decision. Check the
+[current video rates](https://dev.meta.ai/docs/pricing-rate-limits#muse-video-pricing),
+including input video when used. Multiply by the number of takes. For a
+text-only test, 16 seconds at $0.08 per second came to $1.28 for one take.
+That figure was an estimate. Keep failed requests separate from completed
+takes when comparing quality or usage.
+
 ## Prompt a natural conversation
 
 A reviewer rated both picture and audio highly on a 16-second, 16:9
