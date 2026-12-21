@@ -520,6 +520,52 @@ together and closing small holes in the mask kept the sleeve in front.
   lowered it under speech. The music and screen content were added
   after generation.
 
+#### Keep the speaker recognizable through a change of angle
+
+The fixed view solved the perspective problem. The reviewer still
+thought the hand belonged to someone else. A matching sleeve alone
+did little to establish who was acting. When identity matters, start
+on the face and show the turn into the action in one continuous shot.
+
+We adapted the [speaker reference workflow](#match-a-speaker-across-new-dialogue)
+to two people. The inputs for one 16-second landscape take were four
+stills, a 5.4-second speaking video and 5.3 seconds of clean mono audio.
+Each pair of stills showed a wider view and a detail of one speaker.
+The video and audio put the speakers in the same order. We named each
+person's references explicitly and gave each a different delivery cue.
+
+> Two continuous shots. Exactly one cut, at nine seconds. Start at
+> seated eye height with both eyes and lips visible. Her eyes lift from
+> the page. A quick pickup, a little weight on the key noun, then let
+> the last syllable fall. Without cutting, glide past her left cheek
+> to just behind her left shoulder. Keep her profile, then the back of
+> her head, on the left. Follow her sleeve down to her hand. Settle
+> before the swipe. In the second shot, his pencil stops as he reads.
+> He glances up just above the lens. Lift the word that changes the
+> meaning of the question. Stay on him while he listens.
+
+**What held up.** The face, profile, shoulder and hand remained in one
+shot. The source had one cut, at 8.33 seconds. The second speaker looked
+up from his notes and addressed the call. Both screens needed moving
+corner tracks. Render one page for both and adjust the blur as focus
+moves from the near hand to the far wall. In this take the drag began
+around frame 144, well after the fingertip appeared.
+
+**What needed work.** The first word came out twice. We trimmed the
+first utterance with its matching picture. The object on the far wall
+grew too wide and needed a tracked replacement. The near display slipped
+partly out of frame as the camera tilted up. Keep the hand and the part
+of the page that moves visible through contact. Exact cut times and
+faithful object proportions still need checking.
+
+**Edit for continuity.** The reviewer liked the early sound cue but
+found the flare and rapid alternation distracting. We reduced the rays
+around the moving highlight, kept the sound, let each entrance play
+through and showed one tap. Starting the reply over the listener's
+reaction saved a separate close-up. The same 32.5-second runtime went
+from 14 cuts to eight. The comparison changed several variables and
+still needs viewer feedback.
+
 ## Review before editing
 
 Watch the full take muted, then listen with picture. Check the beginning,
