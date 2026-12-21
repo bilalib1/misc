@@ -343,6 +343,19 @@ wardrobe, lighting and motion on either side of the reused footage.
   for horizontal motion and fit a line to the brightness change along
   that edge for height and tilt. Check the contact shadow in motion.
 
+### Make a choice visible with the sound off
+
+In a text-only test, two objects stayed distinct across three angles.
+Use one bold symbol and a different color on each. Try “Hold both at
+chest height facing us. Keep the face clear. After the reply, bring the
+chosen one forward. The person beside you takes the other.” Name each
+object again in the action. The final movement briefly softened focus,
+then the actor held the selection still. Keep that settled frame.
+
+Check the approach as well as the close-up. A mounting surface became
+visible through a doorway 22 frames before the main cut. A foreground
+mask following the door frame let the added detail appear gradually.
+
 ## Review before editing
 
 Watch the full take muted, then listen with picture. Check the beginning,
