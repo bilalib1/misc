@@ -47,6 +47,16 @@ env -u META_API_KEY -u MUSE_API_KEY ~/.local/bin/muse --disable-shell --approval
 ~/.local/bin/muse export --last --redacted --out session.json
 ```
 
+**If the create request times out, pause before resubmitting.** In one
+test the tool returned `create_uncertain` without a job ID or MP4. The
+allowance looked almost unchanged at first. It moved substantially on
+a later check about two minutes after the error. A meter change cannot
+tell you which job ran or whether it finished. Keep the original session,
+submission time and prompt. Check the export for a job ID. If present,
+ask Muse Code to check that ID and download the output. The browser
+playground history we saw listed only videos made in that browser.
+An empty history there says nothing about a command-line submission.
+
 See Meta's [video generation guide](https://dev.meta.ai/docs/muse-code/video-generation),
 [sign-in guide](https://dev.meta.ai/docs/muse-code/auth) and
 [subscription allowances](https://dev.meta.ai/docs/muse-code/subscriptions).
@@ -783,11 +793,28 @@ For the revision we kept the original moving background, reflections
 and long cast shadow. We mapped the supplied picture onto its matching
 3D model and rendered it along the measured camera path. Check straight
 lines behind the object, the contact shadow and small attachments as
-the view widens. Use the earlier take as a motion reference in a future
-prompt test. Try “Start close enough that only the center detail is
-sharp. Ease backward and slightly sideways. Let the near edge come
-into focus before the whole object appears. Hold as the room settles
-into view.” Judge the result against the same three frames.
+the view widens. The reviewer still perceived a straight pullback.
+Matching the apparent size of a detail left the change in angle too
+small to read.
+
+**Make the rotation visible.** Pick one edge that disappears and a
+second edge that becomes visible. Give the still and the motion clip
+different jobs. Try “Match the shape in @Image1. Follow the camera
+path in @Video1. Start close on the texture. The lens enters from
+frame right. Arc back and right past the fixed object. Its left end
+disappears as we cross straight in front. Settle with the right side
+visible.” Check the change in the outline, the highlights on the
+glass and the moving background with the sound off. Keep the object
+still relative to its mount.
+
+In the local 66-frame edit, a camera moved from about 41 degrees left
+to 33 degrees right. The left side was visible by frame 16, the view
+was nearly square at frame 31 and the right side was clear by frame
+48. Projecting the original room onto separate planes for the wall
+and foreground preserved the lighting. The connecting lead initially
+passed in front of the foreground edge. Give that surface priority
+when hiding the end of the lead. These observations concern the 3D
+edit. We could not evaluate the generated camera move from a timeout.
 
 **Start tracking glass before it shows a picture.** A viewer caught
 flicker at the bottom of a pan. A bright reflection hid part of the
@@ -830,6 +857,24 @@ different people. A continuous answer from an earlier performance
 kept the change in pitch within one breath. We timed the visible
 change to the quieter words. Compare the question, reply and next
 action in sequence before adding music or committing to captions.
+
+**Keep the strongest full sentence as a reference.** A reviewer heard
+both voices as robotic but singled out one quiet answer. Save that
+whole answer with its soft ending. Keep the actual recording at its
+place in the edit if exact delivery matters. Label a separate question
+and reply as timing references. A speaking video can show gaze and
+mouth movement. Mute it if its sound would compete with the voice
+reference. Audition each file alone and verify the order in the call.
+
+An example instruction for this test is “She speaks in the low, close
+voice of @Audio1. Use @Audio2 for the timing of her reply. He glances
+back at the page and hesitates briefly before the last part of his
+question. Use the spacing and pitch changes of @Audio3 for rhythm
+only. Give each actor their own voice. Speak only the quoted lines.”
+Compare the new answer to the saved sentence at equal volume. Listen
+for a natural change of emphasis across the turn and for a change of
+speaker at any splice. This reference combination was submitted with
+the camera test. Its effect on generation remains unverified.
 
 These changes were made in post with existing footage. The following
 are separate prompt tests for future generations. Try one change at a
