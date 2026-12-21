@@ -447,7 +447,7 @@ A viewer wanted to see the work happen on both screens. In one
 teal surfaces. It also tilted up and cropped the far screen despite
 the request for a still camera and four visible corners.
 
-Try this wording for the insert.
+The first test used this arrangement.
 
 > A landscape tablet sits below a larger display. Leave a strip of
 > wall between them. Both screens have a solid flat teal display for
@@ -458,8 +458,8 @@ Try this wording for the insert.
 1. Check the entire hand path before designing the graphics. Inspect
    the top of the far screen, the near bezel and the knuckles at full
    reach. The edit needed a wider view and an extension above the
-   source frame. For the next test, ask for visible wall above the
-   far display and a hand's width of table below the near one.
+   source frame. The viewer found the resulting perspective awkward,
+   even though the two pages moved together.
 2. Measure the fingertip relative to the moving glass. In this source
    at 24 fps, the drag started around frame 142 and slowed near 164.
    In the edit the page coasted to a stop at 178. Recheck the timing
@@ -478,6 +478,47 @@ pages and visible revision were made in the edit. For voice continuity
 we supplied a short clip of the previous exchange, identified the two
 voices in order and asked for “cadence and timbre only.” All four new
 lines survived in this test. Listen across the splice to judge the match.
+
+#### Follow-up test with a fixed viewpoint
+
+For a more natural perspective, give the viewer a seat in the room.
+Keep the two surfaces in different parts of the frame. This wording
+worked in the next take.
+
+> Steady, level over-the-shoulder view. A soft shoulder frames the
+> far left edge. The near screen sits on an angled stand at lower left.
+> The far screen is at upper right. Both fully in shot, straight
+> vertical sides, natural perspective, 45 mm lens. Both surfaces
+> solid flat dark teal. One deliberate upward swipe. Still camera,
+> no zoom.
+
+Both screens stayed in the same shot for 74 frames at 24 fps. Each
+held still enough for a single perspective transform. The finger
+entered well before it started dragging. The page moved from frame
+121 to 137 in this edit, with most of its travel over eight frames.
+Check the matte against a bright page. A dark sleeve close to the
+key color caused speckling. Sampling the green and red channels
+together and closing small holes in the mask kept the sleeve in front.
+
+- **Depth.** Give each distance a detail. A glass catching light in
+  front, a pad beside the hand and blinds across the room gave the
+  eye a sense of scale. For a connecting line, specify both endpoints
+  and what hides the far end. Inspect the moving close-up at full
+  size. One line still ended a few pixels early and needed an edit.
+- **Performance.** The viewer preferred the earlier voices and found
+  the final acknowledgment artificial. Feed the approved exchange
+  back in speaker order. Try “One person asks while looking up from
+  their notes. The other answers while still working. Return to the
+  first person silently underlining a word.” The new take gave a
+  quieter reply and a silent closing action. The speaker looked toward
+  a nearby colleague, so specify an exact eyeline if that matters.
+- **Sound.** Listen to each speaker's two lines back to back. The
+  later lines sounded darker here. Level the phrases separately and
+  compare the consonants before adjusting EQ. Preserve an approved
+  opening sound independently of interface cues. This edit kept the
+  reveal, removed touch tones, brought music in with the walk and
+  lowered it under speech. The music and screen content were added
+  after generation.
 
 ## Review before editing
 
