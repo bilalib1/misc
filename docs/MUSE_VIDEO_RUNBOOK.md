@@ -385,6 +385,26 @@ Listen through the decay and the next line. In this take the last word
 landed so late that shortening the final audio fade from about 260 ms to
 110 ms preserved the ending. Choose the fade after listening.
 
+### Separate a readable action from mechanical accuracy
+
+One take asked for an upright object, a hand pressing down, a single
+pivot rotating in profile and a flat resting position. The audience
+could see the movement from start to finish. An extra pivot appeared
+midway even though the color and silhouette looked plausible. Trace
+each joint through contact and release. If the mechanism itself is
+the claim, use verified footage for that detail.
+
+For lettering on moving glass, inspect the clearest original frames
+before changing speed. In this test optical flow doubled the letters
+where a reflection moved behind them. Keeping the original frame rate
+and tracking a small opaque label onto the pane preserved readability.
+Match its width, angle, blur and foreground occlusion as the pane turns.
+
+Across five 16-second takes, the first conversational cut requested
+at 8 seconds landed between 6.75 and 8.29 seconds. Treat timestamps
+as planning guides. Find the transition in each output before
+reusing inserts.
+
 ## Review before editing
 
 Watch the full take muted, then listen with picture. Check the beginning,
