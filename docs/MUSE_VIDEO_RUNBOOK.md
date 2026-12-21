@@ -770,6 +770,33 @@ entrances and camera moves for brief glimpses of the earlier design.
 In this edit we projected the supplied artwork into existing footage
 and copied the approved audio unchanged.
 
+**Keep the shot when the object changes.** A reviewer preferred the
+first close-up. A replacement showed the right design, but the room
+looked flatter and the camera backed away too quickly. Compare both
+shots at the start, at first sight of the whole object and at rest.
+Track the center and size of one fixed detail, the angle of the
+top edge and the frame where the background comes into focus. In
+this example the detail was still about half its starting width
+after eleven frames. The replacement passed that size by frame four.
+
+For the revision we kept the original moving background, reflections
+and long cast shadow. We mapped the supplied picture onto its matching
+3D model and rendered it along the measured camera path. Check straight
+lines behind the object, the contact shadow and small attachments as
+the view widens. Use the earlier take as a motion reference in a future
+prompt test. Try “Start close enough that only the center detail is
+sharp. Ease backward and slightly sideways. Let the near edge come
+into focus before the whole object appears. Hold as the room settles
+into view.” Judge the result against the same three frames.
+
+**Start tracking glass before it shows a picture.** A viewer caught
+flicker at the bottom of a pan. A bright reflection hid part of the
+screen as it entered, and a color mask darkened patches of the desk
+from frame to frame. Track the outside rim separately from the lit
+area. Anchor the desk treatment to the paper and table edges, keep
+the hand in front and soften the reflection across the glass. Review
+the lower strip of every frame starting just before the rim appears.
+
 **Inspect moving edges twice.** A bright line along a jaw was already
 in the source. A separate hand defect appeared as the replacement
 background crossed a moving sleeve. Compare three consecutive frames
@@ -793,6 +820,16 @@ cleanup. Compare unprocessed dialogue at matched levels, then listen
 with room tone and music. Preserve the parts already working. Here,
 two matching phrases from earlier takes fit around a new line. Check
 the first consonant at each join and leave space for the answer.
+
+**Audition both halves of an exchange together.** We tried a longer
+voice sample with several reactions per speaker, a speaking clip and
+three stills. Muse rate-limited the request before generation, so this
+test tells us nothing about reference length. In the local edit, a
+bright acknowledgment spliced onto a quiet reply sounded like two
+different people. A continuous answer from an earlier performance
+kept the change in pitch within one breath. We timed the visible
+change to the quieter words. Compare the question, reply and next
+action in sequence before adding music or committing to captions.
 
 These changes were made in post with existing footage. The following
 are separate prompt tests for future generations. Try one change at a
