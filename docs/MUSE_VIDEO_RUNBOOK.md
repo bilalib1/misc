@@ -691,6 +691,16 @@ hidden first. The apparent top of a finger moving toward the camera
 can move past a button even when the pad is still over it. These
 measurements describe one take. Recompute them on the next.
 
+**An accurate target can still look too far away.** The viewer still
+found the depth awkward after the timing change. The finger paused
+over the target and dipped a second time. During a later masking test
+it also looked transparent where it crossed the bezel. We kept the wider view,
+steadied the pad relative to the glass during contact and shortened
+the extra dip. Check the silhouette on a white screen, over a dark
+control and at the bezel. Letters showing through skin or a dark rim
+around the fingertip can spoil an otherwise well-timed touch. Play
+through the release at normal speed before judging the fix.
+
 **Name the two sides before building the screens.** Write down who
 touches the glass, who appears in the main view and who acts next.
 Check the opening detail, the small live view and the wide shot
@@ -699,7 +709,9 @@ just the remote picture's four corners toward the frame edges. Let the
 controls travel out of view with the bezel. Sample the full-resolution
 remote footage throughout the move. Enlarging the finished tablet
 image makes faces soft. Check that the same person keeps moving as
-the picture fills the frame.
+the picture fills the frame. In review, the viewer preferred a direct
+cut to the other room. Let the same sentence continue across the cut
+so the listener knows whose voice they are hearing.
 
 Two checks caught problems that a single still missed. A side view
 of both listeners reached full frame smoothly, but the next angle
@@ -710,12 +722,24 @@ cut. Step through the first and last frames of every inset, including
 any handles used for retiming. A full-frame scene detector can miss
 a change confined to a small corner.
 
+**Draw a sightline from each mounted camera.** A viewer caught a
+side angle inside a call inset even though the correct people and
+background were present. When people face a display and the camera
+sits under it, remote viewers should see them from the front. A
+profile can work in the surrounding scene. Check the live view, the
+small inset and the reply against one front-facing reference, even
+when the main camera moves. Record enough listening time on either
+side of the exact reply. Retiming a different phrase for a small inset
+can approximate the rhythm but cannot guarantee lip sync.
+
 **Show the second action before its result.** In the source the hand
 reached across reflective glass. The edit originally dissolved into a
-new page without a clear press. The revision put a high-contrast control
-on the finger's path, changed its appearance under the finger, then
-showed the page four frames later. Watch muted at normal speed. Can
-someone name the control, say who used it and point to the result?
+new page without a clear press. A large separate button made the
+action obvious but the reviewer found it oversized. We moved the
+action into the bottom row, matched its neighbors' dimensions and
+changed its color briefly on contact. The page appeared four frames
+later. Watch muted at normal speed. Can someone name the control,
+say who used it and point to the result?
 
 **Inspect moving edges twice.** A bright line along a jaw was already
 in the source. A separate hand defect appeared as the replacement
@@ -731,6 +755,16 @@ each line and lower the close microphone sound in the gaps. Leave
 continuous room tone or music underneath. Listen once on headphones
 for repeated clicks and once on speakers for clipped word beginnings.
 
+**Keep a short reference for the delivery, too.** A viewer preferred
+the voice in two earlier edits. Comparing the source tracks showed
+that both edits used the same performance. An expressive acknowledgment
+and a change of pitch preceded the task in that take. The later take
+went straight into an instruction. The difference was audible before
+cleanup. Compare unprocessed dialogue at matched levels, then listen
+with room tone and music. Preserve the parts already working. Here,
+two matching phrases from earlier takes fit around a new line. Check
+the first consonant at each join and leave space for the answer.
+
 These changes were made in post with existing footage. The following
 are separate prompt tests for future generations. Try one change at a
 time with the same references, words and duration.
@@ -738,6 +772,8 @@ time with the same references, words and duration.
 | Variable | Wording to try | Pass condition |
 | --- | --- | --- |
 | Touch | “Her index finger approaches the lower center of the glass, rests against it for a beat, then lifts clear. The wrist stays in view.” | A viewer can pick one contact frame before any graphics are added. |
+| Remote camera | “Fixed camera just below the center of the display, facing both people across the table. Both look just above the lens. Listen for two beats, say the quoted reply once, then return to the paper.” | Both faces remain visible from the same position before, during and after the reply. |
+| Delivery | “She recognizes what he means. A short, bright acknowledgment while looking at him, then an easier, quieter phrase as she looks down.” | Compare the first response with the reference. Does the pitch change coincide with the glance, and is the acknowledgment spoken only once? |
 | Starting angle | “First frame already behind his right shoulder. His ear and shoulder stay at the far left. Hold that angle as he speaks. The entire display stays in view.” | The first syllable and the last share the same view. Nobody passes between the camera and the display. |
 | Vocal detail | “Room-distance conversation. One small inhale before the first answer. Quiet pauses after that. Let the listeners react with their eyes.” | Play the whole exchange. The pauses sound varied and each first consonant is intact. |
 
