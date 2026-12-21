@@ -250,6 +250,33 @@ moved later speech and its captions about 0.42 seconds earlier. Keep a
 copy of the source timings so that editing decisions are distinguishable
 from the model's timing.
 
+### Revise a sequence after viewer feedback
+
+**What the reviewer liked.** The first half of the 14-second test felt
+convincing, especially the camera rising, panning and widening in one
+move. The prompt had asked for low tracking followed by a tilt up. The
+perceived zoom was an observation. We did not control the focal length.
+
+**What fell short.** The last exchange described the characters without
+moving the scene forward. The audience had little time to see a reaction.
+A caption identified the location, but the audience wanted to follow
+the actors to a named destination. Repeated background props looked out
+of place when the viewpoint changed.
+
+**Directions for the next take.** These are tests awaiting review.
+
+| Keep or change | Prompt direction | Check on the first viewing |
+| --- | --- | --- |
+| Keep the camera movement | “Start low tracking their feet. Rise and pan with them as the view widens slightly. Settle as they reach the doorway.” | One continuous movement connects the detail to the room. No sudden jump or distracting zoom. |
+| Establish the route | Start behind the group outside the destination. Give them a landmark to pass, then a handle to reach. Put the name on the door facing the approaching camera. | The audience can follow the walk and read the name before anyone passes through. |
+| Design each view separately | Name the material behind the subject, the opposite wall seen on the reverse angle and the light source. Replace a distracting prop with a specific surface. | Both angles fit the same floor plan. Look for duplicated furnishings and stray writing. |
+| Give the reply a purpose | Ask about a concrete next step. Let the answer change when or how the group can act. Reserve the last beat for a glance or gesture. | The viewer can say what changed and see someone register it before the cut. |
+| Preserve a specific object | Check the approved reference for dimensions, proportions, material and visible features. Request a bare mounting surface and clearance around it if the part will be added in post. | The object retains its shape and scale when the camera moves. Record which details came from the reference. |
+
+If an existing insert already reads well, keep its source frames and sound.
+Spend the new generation on the approach and ending. Check continuity of
+wardrobe, lighting and motion on either side of the reused footage.
+
 ## Review before editing
 
 Watch the full take muted, then listen with picture. Check the beginning,
