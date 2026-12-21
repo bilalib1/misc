@@ -356,6 +356,21 @@ Check the approach as well as the close-up. A mounting surface became
 visible through a doorway 22 frames before the main cut. A foreground
 mask following the door frame let the added detail appear gradually.
 
+### Let a sound lead the reply
+
+“Raise the object to eye level. Let us see it and hear a light clink
+before the first word. Hold it there through the reply.” In a text-only
+take the clink and lift landed before speech. The item was small, so
+the sound helped identify it. Check on a small display without captions.
+Set levels for each voice separately if one sounds farther away.
+
+Inspect both sides of every moving doorway frame by frame. One take
+showed the same person still approaching and already inside. The repair
+extended the moving panel across the lens with matching motion blur
+until the first figure was gone. For a fresh prompt, try “Cut when the
+panel covers the lens. Open the next shot inside.” This last instruction
+is a proposed test.
+
 ## Review before editing
 
 Watch the full take muted, then listen with picture. Check the beginning,
