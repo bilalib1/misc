@@ -72,6 +72,28 @@ text-only test, 16 seconds at $0.08 per second came to $1.28 for one take.
 That figure was an estimate. Keep failed requests separate from completed
 takes when comparing quality or usage.
 
+Check **Payment activity** again if a verification error coincides with a
+pending card entry. In one test the ledger initially appeared empty. It
+later showed a temporary authorization larger than the monthly usage cap
+while metered spend remained zero. The receipt named the billing reason
+and supplied a reference number. Check those fields before interpreting
+a pending amount as the cost of a take. Keep account details private.
+
+### Compare several creative options across usage windows
+
+1. Lock the common visual test. Keep the format, runtime, key action and
+   closing frame consistent. Give each option its own cast, problem and
+   visible outcome. Write down the last action before drafting the lines.
+2. Give each option a separate folder. Save the request before submission.
+   Record the job state and any output there. After a reset, check for
+   unfinished work and existing media before starting a new take.
+3. Review the generated picture and sound before editing. Note the first
+   frame on which someone can understand the outcome, then watch the
+   ending without captions. Capture the viewer's response separately.
+4. If several variables changed, compare which story reads best. To
+   isolate a prompting technique, keep the cast and action fixed and
+   vary only that instruction in a later test.
+
 ## Prompt a natural conversation
 
 A reviewer rated both picture and audio highly on a 16-second, 16:9
