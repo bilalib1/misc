@@ -1061,6 +1061,83 @@ drove eleven characters and eleven quiet glass sounds. Enlarging
 the inset made the hand action readable. Check both the isolated
 take and the final composite at the intended viewing size.
 
+### Repair a camera move and a performance separately
+
+**Follow-up on the walk.** The reviewer saw a distorted zoom as the
+subject sat down. The lower frame difference in the previous test hid a
+problem. The background and the subject changed scale at different rates.
+We removed the interpolated passage and kept the native cut between frames
+35 and 36 of the four-second take. The camera stays behind the subject and
+follows the descent in the second angle. Compare a straight cut with the
+repair at normal speed before trying to hide a change of viewpoint.
+
+**A smoother reveal.** We gave Muse three views of the same object in its
+actual setting. They showed the opening detail, the intermediate angle and
+the wider composition. We requested one four-second take.
+
+> One continuous practical product shot on a motorized curved slider.
+> First frame exactly @Image1, passing through @Image2 at 1.4 seconds
+> without stopping, last frame exactly @Image3. Move backwards in one
+> shallow horizontal arc, from left of center past straight on to the
+> right. Slow gradually to rest in the last half second. The object is
+> fixed in place. Constant exposure, soft motion blur, no focus hunting.
+
+The camera kept moving through the middle angle. We retained the first
+74 frames at 24 fps and trimmed eight nearly still frames elsewhere.
+During the half-second the viewer had flagged, the center of a dark
+circular detail moved from x = 701 to 634 pixels in the 1280-wide
+image. It travelled in the same direction throughout. Check a second
+point on the outer edge as well. A smooth center can coexist with a
+changing silhouette or crawling texture.
+
+**A new line in a familiar voice.** The reviewer preferred one short,
+casual reply to the other lines by the same speaker. Keep that recording
+in the edit. Use it again as an audio reference for a new shot. Attach
+one tightly cropped image for the cast and another for the view at the
+end of the action. In a nine-second test we used this direction, adapted
+here for another conversation.
+
+> @Image1 is casting and wardrobe. @Image2 is the view we arrive at
+> after the action. Use @Audio1 for the speaker's voice identity, quiet
+> conversational register and vocal texture only. Say only the new words
+> below. A friend has just asked about the plan. She's already found the
+> answer. A little smile in the short “yeah”, then run the next few words
+> together while she works. Soft trailing consonants. At 0.3 seconds,
+> “Yeah, let me check.” Eyes down. Forearm supported. One small press
+> with the pad of the index finger, contact, then relax and release once.
+> Hold the camera steady through the press. At 2.5 seconds arc past her
+> shoulder at a fixed distance. At 3.3 seconds, “Here's the list.”
+> Then, as she checks a detail, “We're still missing two names.”
+> Light stress on “two”. Finish by 7.4 seconds. Quiet room tone.
+
+The new take kept the soft opening and varied the inflection across
+the next two phrases. That was the editor's assessment. Reviewers
+had only endorsed the reference reply at the time of this test.
+We kept the new native speech, adjusted gain and trimmed room tone
+between phrases. Listen again without picture for repeated cadence,
+an audible breath at a splice or a reference line repeated by mistake.
+
+**Check the transition inside the take.** Despite the continuous-shot
+direction, Muse dissolved between the face and the hand. Frames 56–67
+contained a double image. Cutting directly from 55 to 68 retained the
+start of the reach, the press near frame 73 and the response on frame
+78. Check the hand and the screen separately. We restored the incoming
+picture under the real fingertip before the change of state.
+
+The second reference appeared near frame 132 of 216. Search the whole
+take for a reference match. We lined up the hand, screen corners and
+background with the saved shot, then cut from frame 131 to the matching
+frame of the original. This preserved the earlier synchronized gesture.
+Frame numbers here start at zero and apply to this take only.
+
+**Check the composite and mix.** The reviewer also noticed a wall edge
+covering the foreground subject. Restore the original soft shoulder edge
+above the replacement background and keep captions on top. Check the
+beginning, middle and end of the move. For the earlier typing sequence
+the viewer found the taps too hard. We kept the contact times, softened
+the high frequencies and reduced the peak in the typing passage by about
+12 dB. Compare against the voice and score at the same playback volume.
+
 ## Review before editing
 
 Watch the full take muted, then listen with picture. Check the beginning,
