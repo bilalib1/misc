@@ -6,6 +6,40 @@ natural speech and handheld footage. The same review loop applies to other
 styles. The timing and audio measurements below come from individual takes.
 Use them as starting points.
 
+## Reuse the approach from an approved edit
+
+The reviewer approved a 34-second cut after revisions to two shots. We
+removed an artificial shadow from a lit screen, replaced a listener’s
+reaction and used a single take for a swipe on a touchscreen.
+The decoded audio matched the previous edit exactly. Use this approach
+when the conversation already sounds right and only the picture needs work.
+
+1. **Keep the soundtrack and mark the exact gaps.** Listen for who is
+   speaking and when the result of the action needs to be visible. Pick
+   the first replacement frame before the hand starts moving. Save it
+   without captions so you can keep the existing subtitle timing.
+2. **Choose references for the job.** For a [listener](#give-the-listener-a-separate-take),
+   use a front-facing still and describe the closed mouth, gaze and blink.
+   For a [moving shot](#follow-a-gesture-without-speeding-up-or-freezing),
+   use an opening still and a second view *beyond* the intended cut.
+   Describe which foreground object passes the background, where the
+   fingertip lands and what remains still after the gesture.
+3. **Leave room to trim.** In this cut, 4.5 seconds of a six-second
+   take carried the reach, drag and release. The remaining 1.5 seconds
+   let us cut while the camera was still moving. We also selected 32
+   consecutive frames from a four-second reaction at 24 fps. Both edits
+   used native playback speed.
+4. **Check the join in motion.** Play from half a second before the
+   splice through half a second after it. Follow one background edge and
+   the hand. A matching still can hide a sudden change in speed. Then
+   mute the finished scene and identify the speaker by mouth movement
+   alone. Listen once more with sound to confirm the timing.
+
+For planning, the two selected takes required ten generated seconds.
+The two rejected gesture attempts added another ten. Count every attempt
+in the budget. The reviewer approved the finished sequence as a whole.
+The comparisons below record where the individual attempts differed.
+
 ## Generate one take
 
 1. Decide what the viewer should see, hear and understand by the last frame.
