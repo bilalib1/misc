@@ -1001,6 +1001,66 @@ Run each of these prompt tests separately on a future generation.
 | Visible speech | “From behind his left shoulder, keep the line of his cheek and jaw visible. He asks the question while looking at the display. His jaw settles as the other person answers.” | The jaw moves through the stressed vowels and rests while the other person speaks. |
 | End of the move | “Follow the hand to the display in one smooth move. Come to rest as the page stops. Keep the four corners still through the reply and for one beat afterward.” | Review the screen edges against a fixed guide. Can the viewer read the result before the next cut? |
 
+### Replace only the movement that failed
+
+Start with the viewer's saved file. Check its duration and match it to
+the edit you plan to reuse. Mark where the old shot starts and ends,
+then look inside it for a change of angle, an object passing close to
+the lens or a hidden transition. Save a still on each side of the
+*unwanted movement*. Those two stills may be much closer together
+than the editorial cuts.
+
+In a 36-second source we needed two replacements. The first was the
+middle of a follow shot. The second was the participant video inside
+a display. We generated four and seven seconds respectively, each as
+one new shot in Playground. The usage page later reported 11 seconds
+and $0.88. There was no video input in either request. Check the
+current rate and the usage page for each project.
+
+**Follow shot with two stills.** We selected frames 202 and 288 at
+24 fps. The first established which side of a doorway the camera was
+on. The second established the final view over the person's shoulder.
+The useful directions were “First frame is exactly @Image1. Last
+frame is exactly @Image2.” We described what should stay on each edge,
+then gave the camera operator a physical cue. “As he sits, descend
+WITH his shoulder and tilt gently down.” We requested a half-second
+hold before the next gesture.
+
+The two endpoints matched closely and the camera stayed behind the
+subject. Despite the explicit request for continuous movement, frame
+36 jumped to a much closer view. The final 17 frames were nearly
+static. Keep checking the middle even when both ends look right.
+For the next generation, test a third reference at the instant the
+person starts to sit. Keep the first two images, length and words
+fixed except for the instruction assigning the new reference.
+
+In post, we matched the outline of the subject's back at several
+heights and continued the downward camera move over the gap. We
+rejoined the moving end of the take before the hold. At 256 × 144,
+the largest mean absolute difference between adjacent grayscale
+frames around the jump fell from about 67 to 18 on a 0–255 scale.
+That only measures abrupt change. Inspect the background, sleeves and
+screen edges for stretching before calling the repair convincing.
+
+**Call window with one still and timed audio.** A viewer spotted a
+person holding a sheet of paper during an audible typing sequence.
+The new reference showed the same faces and room with the paper
+cropped out. We asked for a wider frame, empty hands and just one
+touchscreen on the table. We specified who listens, the word on
+which the speaker looks down, when her wrists settle and when she
+looks back up. The listener followed her gaze a beat later. All
+these inputs changed together, so this test cannot isolate the
+effect of cropping the reference.
+
+We placed the selected reply in a seven-second audio file with quiet
+time on both sides. The generated recording matched the reference
+closely enough to measure about 5.5 frames of delay by cross-correlation.
+We kept the original mix and advanced the picture through the reply.
+We then timed the finger contacts separately. Eleven visible taps
+drove eleven characters and eleven quiet glass sounds. Enlarging
+the inset made the hand action readable. Check both the isolated
+take and the final composite at the intended viewing size.
+
 ## Review before editing
 
 Watch the full take muted, then listen with picture. Check the beginning,
