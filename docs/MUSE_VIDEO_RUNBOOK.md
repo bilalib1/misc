@@ -1127,7 +1127,8 @@ picture under the real fingertip before the change of state.
 The second reference appeared near frame 132 of 216. Search the whole
 take for a reference match. We lined up the hand, screen corners and
 background with the saved shot, then cut from frame 131 to the matching
-frame of the original. This preserved the earlier synchronized gesture.
+frame of the original. This preserved the earlier synchronized gesture
+and also brought back its hand and camera defects. See the follow-up below.
 Frame numbers here start at zero and apply to this take only.
 
 **Check the composite and mix.** The reviewer also noticed a wall edge
@@ -1137,6 +1138,80 @@ beginning, middle and end of the move. For the earlier typing sequence
 the viewer found the taps too hard. We kept the contact times, softened
 the high frequencies and reduced the peak in the typing passage by about
 12 dB. Compare against the voice and score at the same playback volume.
+
+### Follow a gesture without speeding up or freezing
+
+The reviewer saw distortions around a finger and the left edge of a
+tablet. The camera seemed to rush in and then stop completely. The
+other shots felt natural. Comparing the source with the edit revealed
+three changes in the problem area. We had moved the hand separately,
+enlarged the picture over a short interval and repeated the last frame.
+Matching a single frame had concealed the change in camera speed.
+
+Start the replacement **before the reach**, while the hand rests and
+the camera is already moving. Select a second still a little beyond
+the point where you intend to cut. Borrow the physical directions
+from a successful walking shot. Specify the operator's height, the
+direction of travel and what passes through the frame. Keep one
+native take through the contact, release and withdrawal.
+
+| Trial | What we asked for | What we saw |
+| --- | --- | --- |
+| Five seconds | A lateral step and one upward swipe between two reference images | The camera continued moving, but an extra paragraph appeared between sections. |
+| Five seconds, same stills and camera wording | A shorter drag and the exact order of adjacent sections | The extra paragraph disappeared. The finger rose above the bezel and the picture went nearly still by frame 97. |
+| Six seconds, a farther endpoint | A low wrist, a drag to the middle of the page and a camera still moving at the cut | We kept the first 108 of 144 frames. The finger stayed inside the display during the stroke. The camera kept drifting while the result was readable. |
+
+This is the wording to try first, adapted for a different document.
+Duration, endpoint and gesture all changed in the last test. Their
+individual effects are still uncertain.
+
+> Start exactly on @Image1. A single six-second documentary tracking
+> shot. Already moving when we enter, at seated height. Take small
+> steady steps sideways to the right around the chair, fixed 40 mm
+> lens. The near shoulder moves left faster than the shelves. Reach
+> @Image2 only in the last half second, still moving at the cut.
+> The speaker looks down. Wrist low, other fingers loosely curled.
+> Rest the index pad on the lower half of the page. Drag it to the
+> middle of the glass with light pressure for half a second. Draw
+> the hand back down beside the stand. Both displays scroll together
+> with that swipe. The only things below “1. Summary” are a fine rule,
+> white space, then “2. Schedule” and one bullet, “Wednesday”.
+> The words stay still while the operator keeps walking gently.
+
+Check contact against the bezel at full size. Compare the first moving
+line on both screens and read every intermediate line. In the selected
+take the main headings stayed legible, with some softness in the smaller
+type. Preserve the native hand edges when the gesture works.
+
+Check the last half second separately. At 1280 × 720 and 24 fps we
+tracked high-contrast features above the captions, excluding bright
+page interiors. The largest median horizontal shift between frames
+fell from about 18 pixels to 8. The final 12 frames went from zero
+median movement to about 5 pixels per frame. These figures describe
+this shot. Use playback to judge the pace.
+
+### Give the listener a separate take
+
+The reviewer spotted a participant speaking silently on a small screen.
+The first part of a later reply had been reused under someone else's
+question. Check the listener's mouth with sound off, then verify that
+the visible speaker matches the audible voice. Muting a clip leaves
+the lip movement intact.
+
+Use a front-facing still of both listeners and request a short reaction.
+
+> Locked room camera. Both people listen to the colleague on the monitor
+> just above the lens. Both pairs of lips stay gently closed throughout.
+> Her eyes settle on the monitor. She blinks once, head almost still.
+> The man keeps his eyes on the same colleague. Hands at rest. Room air
+> only. One uninterrupted view.
+
+Muse supplied more than one blink in four seconds. Frames 22–53 gave
+32 continuous frames with one blink and closed mouths. Use just that
+interval under the other person's speech. In the same shot the reviewer
+noticed a dark patch following the fingertip across a lit screen. It came
+from the edit. Removing the added shadow and reflection left the button's
+pressed state and the incoming picture to signal contact.
 
 ## Review before editing
 
