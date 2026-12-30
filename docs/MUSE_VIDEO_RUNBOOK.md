@@ -15,8 +15,8 @@ this file's history at commit `b12017a`.
 2. Fix the framing in a still image first. Muse copies the still.
 3. Never attach pictures or video made by another AI. Real footage and
    Muse's own earlier takes are fine.
-4. For a voice, attach a recording of a real person talking. Do not describe
-   the voice.
+4. For a voice, attach a recording of a real person talking if you can. Do
+   not describe the voice.
 5. Give every spoken line a reason: who asked, or what the speaker just saw.
 6. Never ask for background sound, blur, phone-quality sound or a laugh.
 7. Get one hard clip approved before making the rest.
@@ -35,7 +35,7 @@ result the reviewer rejected.
 | Motion blur, compression, automatic exposure hunting, a phone-call sound | It looked and sounded like a bad connection. Soft focus behind a person is fine. |
 | “Warm and relaxed”, “easy cadence” or any other voice description on top of a voice sample | A flat, robotic voice. |
 | “Amused”, “a smile you can hear” | A laugh before the line. |
-| Muse's own narration as the voice sample | Every scene made from it sounded robotic. |
+| A flat piece of Muse narration as the voice sample | Every scene made from it sounded robotic. |
 | Notes about head bobs, small nods or jaw movement | The reviewer asked us to drop them. Say where she looks and let Muse move her. |
 | Moving a prop slightly (“tilts the tablet, then lets go”) | The tablet slid back by itself. Say it never moves. |
 | Pictures or video made by any other AI, or your own drawn or rendered scenes | Muse copies their style. See [what you can attach](#what-you-can-attach). |
@@ -49,10 +49,13 @@ their look.
 | Reference | Fine to use | Never use |
 | --- | --- | --- |
 | Pictures and video | Real photos and footage, real app screenshots, and Muse's own earlier takes | Anything from another AI model, or your own drawn or rendered scenes |
-| Voices | Real recordings of real people talking | Computer voices, and Muse's own narration |
+| Voices | First choice: real recordings of real people talking. Second choice: a line from an earlier Muse take that a person rated as natural | Computer voices from any other tool, and Muse lines nobody has rated or that sounded flat |
 
-- Muse's own takes are fine for the picture, not for the voice. Narration
-  made from an earlier Muse voice came out robotic.
+- Prefer the real recording when you have both. Muse's own audio can also
+  work. The best line in our ad used a short exchange from an earlier take.
+  A flat piece of Muse narration gave us flat scenes.
+- A sample carries its delivery with it. Pick one where the person is
+  answering or reacting, not presenting.
 - If a still from a Muse take needs a change, crop or edit that still, or put
   a real screenshot into it. Do not fill the gaps with another AI tool.
 
@@ -130,10 +133,11 @@ Several things changed at once, so we cannot say which mattered most.
 
 | | Lines rated good or amazing | Narration rated robotic |
 | --- | --- | --- |
-| Voice sample | A real person chatting, unscripted | Cut from an earlier Muse take |
-| Voice description | None, or a word or two about the moment | A sentence on warmth and pace |
+| Voice sample | A real person chatting for one line. For the best line, a five-second exchange from an earlier Muse take | Narration cut from an earlier Muse take |
+| Voice description | “Easy and unhurried”, or “softly in the familiar second voice” | “Warm and relaxed, talking, not reading”, with “easy conversational cadence” |
 | Why it is said | Answers a question or starts a task | Explains to nobody in particular |
 | What the speaker is doing | Typing, sharing a screen, looking at someone | Nothing |
+| Speaker | On screen, talking to someone we also see | Off camera |
 | Length | One short sentence | Two or three long ones in a row |
 
 - **Best line:** she is asked for something, looks down, types, and answers
@@ -175,8 +179,7 @@ Several things changed at once, so we cannot say which mattered most.
 > Each line is spoken once, and nobody else speaks. Sound: his voice close by,
 > and a soft tap when a finger touches the glass. No music, titles or captions.
 
-- Use the same real sample for every scene. Do not switch to a piece of the
-  first finished scene.
+- Use the same sample for every scene, so the narrator does not change.
 
 ### Measure it, then listen
 
