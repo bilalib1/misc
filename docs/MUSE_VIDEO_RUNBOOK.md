@@ -173,13 +173,74 @@ changed together, so their individual effects remain open questions.
 
 | Direction | Wording to try | Playback check |
 | --- | --- | --- |
-| Observer | “A single unbroken 16-second ordinary handheld phone recording with live sound, landscape” followed by who holds the phone, where they sit and why they save the moment. | Is the viewpoint plausible throughout? |
+| Observer | “A single unbroken 16-second ordinary handheld phone recording, landscape” followed by who holds the phone, where they sit and why they save the moment. | Is the viewpoint plausible throughout? |
 | Speaker | “Sincere, quiet. Only the woman sitting beside us speaks.” Give the listener a visible response. | Can you tell who is speaking without captions? |
 | Framing | “three-quarter view from an arm's length away, both eyes and lips visible” | Can you see the eyes shift and the lips close on M, B or P? |
 | Light and depth | “Soft uneven afternoon light across her face from a window on her left, natural shine on her nose, fine creases under her eyes, real shadow beneath her chin.” Name objects that remain visible behind her. | As the head turns, look for moving highlights, cheek shadow and movement relative to the background. |
 | Camera | “Ordinary phone lens, subtle hand drift, a little motion blur, automatic exposure adjusting as she leans forward. No portrait blur, retouching, studio lighting, smooth camera moves or color grade.” | Does the background stay legible? Are skin and hair detailed in motion? |
 | Voice | “her own low, slightly grainy, conversational American voice, the little intake of breath and movement of her cheeks, throat and lips in sync with each word” | Does the breath match the visible effort? Does the voice change with the smile? |
-| Sound | “Live phone mic perspective throughout, close voice, paper rustle, quiet distant traffic” followed by the sounds to omit. | Does the voice remain at a believable distance as the phone moves? |
+| Sound | “Clean, close voice, one paper rustle. Complete silence between phrases.” Then the sounds to omit. See [keep the background silent](#keep-the-background-silent). | Are the gaps between words silent? Does the voice remain at a believable distance as the phone moves? |
+
+### Keep the background silent
+
+**Never ask Muse for background sound.** A reviewer heard “so much
+background white noise” in a take whose prompt asked for “live stereo
+sound” and “quiet office air”. Earlier versions of this guide suggested
+that kind of wording. It has been removed. The sample prompts below were
+tested with their original sound wording, so check the sound again when
+you use them.
+
+- **Leave these out of every prompt:** room tone, room sound, live sound,
+  ambience, office air, distant traffic, street noise, phone mic.
+- **Name only the sounds you want:** the voice and, at most, one or two
+  short ones such as a tap or a rustle.
+- **A list of “no hiss, no hum, no room tone” did not work.** The next
+  take named a collar microphone, a silent carpeted room and complete
+  silence between phrases. Its gaps measured −35 dB, against −44 dB
+  before. Several words changed at once, so the cause is unknown.
+- **Measure every take before showing it.** Check the level between
+  phrases as well as the voice. Both of these takes sat only 25 to
+  29 dB below the voice, which is easy to hear.
+- **Remove steady noise from the clip's own sound.** Learn the noise from
+  the gaps, then reduce it across the whole clip and copy the picture
+  untouched. Here the gaps fell from −36 to −69 dB, loud speech
+  changed by at most 0.7 dB and the transcript stayed the same. This is
+  different from blurring or filtering the voice, which is not allowed.
+  Listen for watery or clipped words afterwards.
+
+### Choose who is speaking
+
+- **A narrator needs closed lips on screen.** In one take an off-camera
+  woman narrated while a woman in the picture smiled with parted lips.
+  The reviewer took it for bad lip sync. Say that nobody in the picture
+  speaks and that lips stay closed. Give the person something silent to
+  do, such as waving hello. A narrator of a different gender also helps.
+- **Do not use someone reading sentences aloud as the voice sample.** The
+  reviewer called the result robotic and flat. Attach natural conversation
+  or no sample at all.
+- **Give the narrator a place and a reason to talk.** “He stands behind
+  her shoulder and tells a friend beside him what she is doing” replaced
+  “clear, full-quality studio voice”. Put each vocal cue beside its phrase.
+- **Do not ask a narrator to sound amused, or for “a smile you can hear”.**
+  That produced a short laugh before the line, and the reviewer asked for
+  it to be removed. Use “warm and relaxed” and list only the quoted words.
+  Check the half second before each phrase for a laugh or loud breath. One
+  that ends before the first consonant can be cut without a new take.
+
+### Match app screens in a room
+
+- **Attach one screenshot per state and name its screen.** “The tablet
+  shows exactly @Image1. Just after the tap it changes to exactly
+  @Image2.” Three takes in a row kept the layouts recognizable, and the
+  finger reached the button as the voice named it.
+- **Say what a screen must not show.** Muse added call buttons and a clock
+  to a video call until the prompt said “clean video, with no buttons,
+  icons, clock or text”.
+- **Place a webcam in full.** “Clipped to its top edge” once came back
+  under the monitor. “Sits on top of the monitor, above the picture. The
+  bottom edge is plain” fixed it.
+- **Tie the small self-view to the same instant.** “In the small picture
+  she makes the same wave at the same time” worked in both takes.
 
 ### A reusable 16-second structure
 
@@ -201,7 +262,7 @@ to stop. Use the interruption to motivate the change in expression.
 This is an adaptable example. Substitute the setting, speaker, gesture and
 dialogue together so they make sense in the new scene.
 
-> A single unbroken 16-second handheld phone recording with live sound,
+> A single unbroken 16-second handheld phone recording,
 > landscape. A friend is sitting beside an adult potter after the first
 > firing in a shared studio. Only the potter speaks.
 >
@@ -216,15 +277,15 @@ dialogue together so they make sense in the new scene.
 >
 > 10–16 seconds. As she whispers “Look at that blue,” the same phone turns
 > toward her friend lifting a repaired blue bowl into the sunlight. Hold on
-> the glaze catching the light. Close phone mic, a sleeve brushing the
-> bench, distant street noise. No other speech, music, titles or subtitles.
+> the glaze catching the light. Clean, close voice, a sleeve brushing the
+> bench, complete silence otherwise. No other speech, music, titles or subtitles.
 
 ### A tested five-second selfie prompt
 
 For the original five-second, 9:16 text-only test, use the prompt below.
 The fixed phone leaves the speaker free to use both hands.
 
-> Single uninterrupted casual front-camera phone clip, as if recorded to send a friend. An adult South Asian woman in a plain faded T-shirt sits on the edge of an unmade bed, a little off center, with a laundry basket partly visible. The phone is propped at dresser height and stays still, with ordinary phone sharpness and subtle auto-exposure, natural skin texture, a few loose hairs, and the background legible. Soft afternoon window light falls unevenly across her face. She holds one plain sock near her chest, clocks it with a quick sideways glance, then makes eye contact with the lens. She says this exact line aloud in relaxed conversational English, starting almost immediately and finishing before the cut: “Wait, these were a pair this morning. How do I always lose one?” Put a tiny natural beat between the two sentences and let the last word land with a quick, embarrassed half-smile. Keep her mouth visible and synced to the spoken syllables. Audio sounds like the phone's mic in a quiet room, with a little room tone and cloth rustle. No music, captions, graphics, cuts, beauty filter, studio lighting or ad delivery.
+> Single uninterrupted casual front-camera phone clip, as if recorded to send a friend. An adult South Asian woman in a plain faded T-shirt sits on the edge of an unmade bed, a little off center, with a laundry basket partly visible. The phone is propped at dresser height and stays still, with ordinary phone sharpness and subtle auto-exposure, natural skin texture, a few loose hairs, and the background legible. Soft afternoon window light falls unevenly across her face. She holds one plain sock near her chest, clocks it with a quick sideways glance, then makes eye contact with the lens. She says this exact line aloud in relaxed conversational English, starting almost immediately and finishing before the cut: “Wait, these were a pair this morning. How do I always lose one?” Put a tiny natural beat between the two sentences and let the last word land with a quick, embarrassed half-smile. Keep her mouth visible and synced to the spoken syllables. Clean, close voice and one soft cloth rustle. No music, captions, graphics, cuts, beauty filter, studio lighting or ad delivery.
 
 The speaker started around 0.42 s, glanced away during a pause from
 2.24–2.75 s and finished speaking around 3.97 s. The last second held
@@ -285,6 +346,34 @@ and lip movements agree with the sound.
 ```sh
 ffmpeg -v error -i "$clip" -map 0:a:0 -c:a copy -f hash -hash sha256 -
 ```
+
+### Carry one approved clip through the remaining scenes
+
+Tested on five more scenes made from one approved ten-second clip. All five were usable on the first try, one job each.
+
+- Get one clip approved first. Then give every other scene the same two references from it: a clean still of the room, and six or seven seconds of the narrator with nothing else in the sound. Add that scene's own app screens.
+- Say what each reference is for: the still sets the woman, room and camera position; the voice clip sets only the narrator's voice.
+- Describe the voice as close and clean, with silence between phrases. Leave noise out of the prompt altogether, even as something to avoid.
+- Four scenes can be made at the same time. Each 10 to 12 second clip used about 8 to 10% of the five-hour window.
+- End each scene half a second after its last word. One line ended on the clip's last frame and needed extra picture added.
+
+Look for these before joining:
+
+- **Redrawn app screens.** At full size, compare the first screen of every clip with the screenshot. Muse twice showed a similar screen with different buttons. If the tablet does not move, the real screenshot can be placed back behind the hand without a new take.
+- **A changed background.** If something is removed from the room, such as a monitor, the wall behind it is invented again in each clip. Make those scenes from one shared still.
+- **A turned head.** The face can change when she turns away from the reference angle. Ask her to keep looking down at the tablet, or end the scene before the turn.
+
+Join scenes from the same viewpoint with quarter-second dissolves. Match loudness between clips, then check the words, the sound between phrases and a frame on each side of every join.
+
+### Make a clip that loops without a visible join
+
+Tested on a silent clip of three coworkers talking, made to repeat for a whole call.
+
+1. Make a ten-second take from a written description. Give each person a turn to talk and something different to do with their hands: open a palm, point with a pen, type a few words. Say “somebody is always talking, and somebody is always moving”, and that they look at each other or the table, not at the camera.
+2. Do not fade the end into the start. The people were in different places, so a half-second fade showed them twice.
+3. Make a five-second bridge instead. Attach a still from about six seconds in, and the first frame. Write “First frame is exactly @Image1. Last frame is exactly @Image2. They arrive naturally, still moving.”
+4. Join the first six seconds to the bridge, with a four-frame blend at each end. Here the change at both joins was no larger than between two ordinary frames.
+5. Check movement in every half second, so no part looks frozen.
 
 ## Intercut two groups without losing track of the cast
 
@@ -924,7 +1013,7 @@ to reframe on the result before a problematic head turn.
 **Listen to the joined dialogue.** Breaths that sounded natural in
 isolation accumulated between turns. Mark the first consonant of
 each line and lower the close microphone sound in the gaps. Leave
-continuous room tone or music underneath. Listen once on headphones
+the gaps silent, or run music underneath. Listen once on headphones
 for repeated clicks and once on speakers for clipped word beginnings.
 
 **Keep a short reference for the delivery, too.** A viewer preferred
@@ -933,7 +1022,7 @@ that both edits used the same performance. An expressive acknowledgment
 and a change of pitch preceded the task in that take. The later take
 went straight into an instruction. The difference was audible before
 cleanup. Compare unprocessed dialogue at matched levels, then listen
-with room tone and music. Preserve the parts already working. Here,
+with music. Preserve the parts already working. Here,
 two matching phrases from earlier takes fit around a new line. Check
 the first consonant at each join and leave space for the answer.
 
@@ -1142,7 +1231,7 @@ here for another conversation.
 > Hold the camera steady through the press. At 2.5 seconds arc past her
 > shoulder at a fixed distance. At 3.3 seconds, “Here's the list.”
 > Then, as she checks a detail, “We're still missing two names.”
-> Light stress on “two”. Finish by 7.4 seconds. Quiet room tone.
+> Light stress on “two”. Finish by 7.4 seconds. Silence between phrases.
 
 The new take kept the soft opening and varied the inflection across
 the next two phrases. That was the editor's assessment. Reviewers
